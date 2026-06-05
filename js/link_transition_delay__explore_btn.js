@@ -1,2 +1,1 @@
 "use strict";(()=>{var s=window.matchMedia("(pointer: coarse)").matches,n;s&&((n=document.querySelector(".explore-btn"))==null||n.addEventListener("click",function(c){var t;c.preventDefault();let e=this,i=(t=e.getAttribute("href"))!=null?t:"#",o=100;e.classList.add("is-clicked"),setTimeout(function(){window.location.href=i},o)}));})();
-//# sourceMappingURL=link_transition_delay__explore_btn.js.map

@@ -6,50 +6,50 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
         <!-- * FAVICON --->
-        <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-        <link rel="shortcut icon" href="/favicon.ico" />
-        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-        <link rel="manifest" href="/site.webmanifest" />
+        <link rel="icon" type="image/png" href="./favicon-96x96.png" sizes="96x96" />
+        <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+        <link rel="shortcut icon" href="./favicon.ico" />
+        <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+        <link rel="manifest" href="./site.webmanifest" />
 
         <!-- * TITLE & DESCRIPTION --->
-        <title>Space Tourism Website - Homepage</title>
+        <title>Homepage | Space Tourism Website</title>
         <meta
             name="description"
             content="So, you want to travel to space? Experience a truly out-of-this-world adventure. Book your journey beyond Earth with our space tourism program and explore the cosmos like never before." />
 
-        <link rel="stylesheet" href="./css/min/main.css" />
+        <link rel="stylesheet" href="./css/main.css" />
 
         <!--* BLOCK APPLE DETECTORS --->
         <meta name="format-detection" content="telephone=no, date=no, address=no, email=no" />
     </head>
     <body class="body">
         <header class="header">
-            <a href="#!" class="logo-btn">
-                <img class="logo-btn__img" src="./assets/images/icons/logo.svg" alt="Logo icon" />
+            <a href="#!" class="logo-btn" aria-label="Go to Home page">
+                <img class="logo-btn__img" src="./assets/images/icons/logo.svg" alt="" />
             </a>
-            <nav class="site-navigation" id="site-navigation">
+            <a href="#site-navigation" class="menu-btn" aria-label="Open menu">
+                <img class="menu-btn__img" src="./assets/images/icons/menu.svg" alt="" />
+            </a>
+            <nav class="site-navigation" id="site-navigation" aria-label="Website pages selection">
                 <div class="site-navigation__close-menu-btn">
-                    <a href="#" class="close-menu-btn">
-                        <img class="close-menu-btn__img" src="./assets/images/icons/menu_close.svg" alt="Menu close button" />
+                    <a href="#" class="close-menu-btn" aria-label="Close menu">
+                        <img class="close-menu-btn__img" src="./assets/images/icons/menu_close.svg" alt="" />
                     </a>
                 </div>
                 <ol class="site-navigation__list">
-                    <li class="site-navigation__item"><a href="#!" class="site-navigation__link active">Home</a></li>
+                    <li class="site-navigation__item"><a href="#!" class="site-navigation__link active" aria-current="page">Home</a></li>
                     <li class="site-navigation__item"><a href="./destination.html" class="site-navigation__link">Destination</a></li>
                     <li class="site-navigation__item"><a href="./crew.html" class="site-navigation__link">Crew</a></li>
                     <li class="site-navigation__item"><a href="./technology.html" class="site-navigation__link">Technology</a></li>
                 </ol>
             </nav>
-            <a href="#site-navigation" class="menu-btn">
-                <img class="menu-btn__img" src="./assets/images/icons/menu.svg" alt="Hamburger menu button" />
-            </a>
         </header>
         <main class="homepage">
             <div class="wrapper">
                 <div class="homepage__content">
                     <div class="homepage__text-container">
-                        <h3 class="homepage__tagline">SO, YOU WANT TO TRAVEL TO</h3>
+                        <p class="homepage__tagline">SO, YOU WANT TO TRAVEL TO</p>
                         <h1 class="homepage__title">SPACE</h1>
                         <p class="homepage__paragraph">
                             Let’s face it; if you want to go to space, you might as well genuinely go to outer space and not hover kind of
@@ -62,8 +62,7 @@
                 </div>
             </div>
         </main>
-        <!-- <script src="./js/min/main.js"></script> -->
-        <!-- <script src="./js/min/reset_focus_on_the_page.js"></script> -->
-        <script src="./js/min/link_transition_delay__explore_btn.js" async></script>
+
+        <script src="./js/link_transition_delay__explore_btn.js"></script>
     </body>
 </html>

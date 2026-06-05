@@ -5,32 +5,35 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
         <!-- * FAVICON --->
-        <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-        <link rel="shortcut icon" href="/favicon.ico" />
-        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-        <link rel="manifest" href="/site.webmanifest" />
+        <link rel="icon" type="image/png" href="./favicon-96x96.png" sizes="96x96" />
+        <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+        <link rel="shortcut icon" href="./favicon.ico" />
+        <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+        <link rel="manifest" href="./site.webmanifest" />
 
         <!-- * TITLE & DESCRIPTION --->
-        <title>Space Tourism Website - Destination</title>
+        <title>Technology | Space Tourism Website</title>
         <meta
             name="description"
             content="Discover the technology that makes space tourism possible. Learn about our powerful launch vehicles, strategic spaceports, and advanced space capsules designed for your comfort and safety." />
 
-        <link rel="stylesheet" href="./css/min/main.css" />
+        <link rel="stylesheet" href="./css/main.css" />
 
         <!--* BLOCK APPLE DETECTORS --->
         <meta name="format-detection" content="telephone=no, date=no, address=no, email=no" />
     </head>
     <body class="body body--technology">
         <header class="header">
-            <a href="./index.html" class="logo-btn">
-                <img class="logo-btn__img" src="./assets/images/icons/logo.svg" alt="Logo icon" />
+            <a href="./index.html" class="logo-btn" aria-label="Go to Home page">
+                <img class="logo-btn__img" src="./assets/images/icons/logo.svg" alt="" />
             </a>
-            <nav class="site-navigation" id="site-navigation">
+            <a href="#site-navigation" class="menu-btn" aria-label="Open menu">
+                <img class="menu-btn__img" src="./assets/images/icons/menu.svg" alt="" />
+            </a>
+            <nav class="site-navigation" id="site-navigation" aria-label="Website pages selection">
                 <div class="site-navigation__close-menu-btn">
-                    <a href="#" class="close-menu-btn">
-                        <img class="close-menu-btn__img" src="./assets/images/icons/menu_close.svg" alt="Menu close button" />
+                    <a href="#" class="close-menu-btn" aria-label="Close menu">
+                        <img class="close-menu-btn__img" src="./assets/images/icons/menu_close.svg" alt="" />
                     </a>
                 </div>
                 <ol class="site-navigation__list">
@@ -44,13 +47,10 @@
                         <a href="./crew.html" class="site-navigation__link">Crew</a>
                     </li>
                     <li class="site-navigation__item">
-                        <a href="#!" class="site-navigation__link active">Technology</a>
+                        <a href="#!" class="site-navigation__link active" aria-current="page">Technology</a>
                     </li>
                 </ol>
             </nav>
-            <a href="#site-navigation" class="menu-btn">
-                <img class="menu-btn__img" src="./assets/images/icons/menu.svg" alt="Hamburger menu button" />
-            </a>
         </header>
         <main class="wrapper wrapper--technology">
             <section class="technology">
@@ -60,7 +60,9 @@
                 </h1>
                 <div class="technology__content">
                     <div class="tab-panel tab-panel--technology">
-                        <nav class="tab-panel__pagination tab-panel-pagination tab-panel-pagination--technology">
+                        <nav
+                            class="tab-panel__pagination tab-panel-pagination tab-panel-pagination--technology"
+                            aria-label="Technology selection">
                             <ul class="tab-panel-pagination__list" role="tablist">
                                 <li class="tab-panel-pagination__item" role="presentation">
                                     <button
@@ -70,6 +72,7 @@
                                         data-tab-name="launch-vehicle"
                                         aria-selected="true"
                                         aria-controls="mId__launch-vehicle-tab"
+                                        aria-label="0 — Launch vehicle"
                                         class="tab-panel-pagination__button active">
                                         0
                                     </button>
@@ -82,6 +85,7 @@
                                         data-tab-name="spaceport"
                                         aria-selected="false"
                                         aria-controls="mId__spaceport-tab"
+                                        aria-label="1 — Spaceport"
                                         class="tab-panel-pagination__button">
                                         1
                                     </button>
@@ -94,6 +98,7 @@
                                         data-tab-name="space-capsule"
                                         aria-selected="false"
                                         aria-controls="mId__space-capsule-tab"
+                                        aria-label="2 — Space capsule"
                                         class="tab-panel-pagination__button">
                                         2
                                     </button>
@@ -101,12 +106,7 @@
                             </ul>
                         </nav>
 
-                        <div
-                            id="mId__launch-vehicle-tab"
-                            data-tab-name="launch-vehicle"
-                            role="tabpanel"
-                            tabindex="0"
-                            class="tab-panel__tab active">
+                        <div id="mId__launch-vehicle-tab" data-tab-name="launch-vehicle" role="tabpanel" class="tab-panel__tab active">
                             <div class="tab-panel__header-group">
                                 <span class="tab-panel__surtitle">THE TERMINOLOGY…</span>
                                 <h2 class="tab-panel__title">LAUNCH VEHICLE</h2>
@@ -168,7 +168,7 @@
                 </div>
             </section>
         </main>
-        <!-- <script src="./js/min/reset_focus_on_the_page.js"></script> -->
-        <script src="./js/min/technology__tab_switcher.js" async></script>
+
+        <script src="./js/technology__tab_switcher.js"></script>
     </body>
 </html>
