@@ -38,118 +38,118 @@
   <h1 align="center">Space Tourism Website</h1>
 
   <p align="center">
-    🚀 Многостраничный веб-сайт для компании космического туризма с адаптивным дизайном.
+    🚀 Multi-page website for the Space Tourism company with adaptive layout.
     <br />
     <br />
-    <a href="https://www.frontendmentor.io/challenges/space-tourism-multipage-website-gRWj1URZ3">Дизайн (макет)</a>
+    <a href="https://www.frontendmentor.io/challenges/space-tourism-multipage-website-gRWj1URZ3">Design (Layout)</a>
     &middot;
-    <a href="https://aleethey.github.io/Space-Tourism-Website/">Демо</a>
+    <a href="https://aleethey.github.io/Space-Tourism-Website/">Live Demo</a>
     &middot;
-    <a href="https://github.com/aLeeTheY/Space-Tourism-Website/issues/new?labels=bug&template=bug-report---.md">Сообщить об ошибке</a>
+    <a href="https://github.com/aLeeTheY/Space-Tourism-Website/issues/new?labels=bug&template=bug-report---.md">Report Bug</a>
   </p>
 
-[![Русский](https://img.shields.io/badge/Русский-blue)](README.md)
-[![English](https://img.shields.io/badge/English-blue)](README.EN.md)
+[![Русский](https://img.shields.io/badge/Русский-blue)](README.ru.md)
+[![English](https://img.shields.io/badge/English-blue)](README.md)
 
 </div>
 
 <!-- TABLE OF CONTENTS -->
 <br />
 <details>
-  <summary>Содержание</summary>
+  <summary>Table of Contents</summary>
   <ol>
     <li>
-      <a href="#о-проекте">О проекте</a>
+      <a href="#about-the-project">About the Project</a>
       <ul>
-        <li><a href="#дизайн">Дизайн</a></li>
+        <li><a href="#design">Design</a></li>
         <li>
-          <a href="#предпросмотр">Предпросмотр</a>
+          <a href="#preview">Preview</a>
           <ul>
-            <li><a href="#interface-preview">Демонстрация интерфейса (Desktop + Mobile)</a></li>
-            <li><a href="#adaptive-preview">Демонстрация адаптива (DevTools Stretch Test)</a></li>
+            <li><a href="#interface-preview">Interface Showcase (Desktop + Mobile)</a></li>
+            <li><a href="#adaptive-preview">Adaptive Design Showcase (DevTools Stretch Test)</a></li>
           </ul>
         </li>
         <li>
-          <a href="#ключевые-особенности">Ключевые особенности</a>
+          <a href="#key-features">Key Features</a>
           <ul>
             <li><a href="#google-lighthouse-benchmark">Google Lighthouse Benchmark</a></li>
           </ul>
         </li>
-        <li><a href="#используемые-технологии">Используемые технологии</a></li>
-        <li><a href="#структура-проекта">Структура проекта</a></li>
-        <li><a href="#поддерживаемые-браузеры">Поддерживаемые браузеры</a></li>
+        <li><a href="#built-with">Built With</a></li>
+        <li><a href="#project-structure">Project Structure</a></li>
+        <li><a href="#supported-browsers">Supported Browsers</a></li>
       </ul>
     </li>
     <li>
-      <a href="#начало-работы">Начало работы</a>
+      <a href="#getting-started">Getting Started</a>
       <ul>
-        <li><a href="#предварительные-требования">Предварительные требования</a></li>
-        <li><a href="#установка-зависимостей">Установка зависимостей</a></li>
-        <li><a href="#сборка-статических-файлов">Сборка статических файлов</a></li>
+        <li><a href="#prerequisites">Prerequisites</a></li>
+        <li><a href="#installation">Installation</a></li>
+        <li><a href="#build-static-files">Build Static Files</a></li>
       </ul>
     </li>
     <li>
-      <a href="#использование">Использование</a>
+      <a href="#usage">Usage</a>
       <ul>
-        <li><a href="#доступные-команды">Доступные команды</a></li>
+        <li><a href="#available-commands">Available Commands</a></li>
       </ul>
     </li>
-    <li><a href="#сложности-при-разработке">Сложности при разработке</a></li>
-    <li><a href="#полученные-навыки">Полученные навыки</a></li>
-    <li><a href="#дорожная-карта">Дорожная карта</a></li>
-    <li><a href="#лицензия">Лицензия</a></li>
-    <li><a href="#контакты">Контакты</a></li>
-    <li><a href="#благодарности">Благодарности</a></li>
+    <li><a href="#development-challenges">Development Challenges</a></li>
+    <li><a href="#key-skills">Key Skills</a></li>
+    <li><a href="#roadmap">Roadmap</a></li>
+    <li><a href="#license">License</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#acknowledgments">Acknowledgments</a></li>
   </ol>
 </details>
 
 <!-- ABOUT THE PROJECT -->
 
-## О проекте
+## About the Project
 
-Основная цель проекта — разработка многостраничного адаптивного веб-сайта для отработки архитектурных подходов с использованием **Sass** и **TypeScript**.
+The main goal of the project is to develop a multi-page responsive website to practice architectural approaches using **Sass** and **TypeScript**.
 
-Проект реализован без применения сторонних UI-фреймворков или CMS с акцентом на создание чистой и масштабируемой кодовой базы. **Sass** задействован для модульной организации стилей, а **TypeScript** обеспечивает типобезопасную клиентскую логику управления интерфейсными состояниями (переключение вкладок, интерактивная пагинация и навигация).
+The project was built without any third-party UI frameworks or CMS, focusing instead on creating a clean and scalable codebase. **Sass** is utilized for modular style organization, while **TypeScript** ensures type-safe client-side logic for managing UI states (tab switching, interactive pagination, and navigation).
 
-### Дизайн
+### Design
 
-Визуальная составляющая базируется на макете [**Space Tourism**](https://www.frontendmentor.io/challenges/space-tourism-multipage-website-gRWj1URZ3) от платформы [**Frontend Mentor**](https://www.frontendmentor.io/). Ключевой задачей была высокоточная (**Pixel Perfect**) реализация интерфейса и его адаптация под различные разрешения экранов с сохранением целостности исходной дизайн-системы.
+The visual component is based on the [**Space Tourism**](https://www.frontendmentor.io/challenges/space-tourism-multipage-website-gRWj1URZ3) mockup from the [**Frontend Mentor**](https://www.frontendmentor.io/) platform. The key objective was a high-fidelity (**Pixel Perfect**) interface implementation and its adaptation to various screen resolutions while maintaining the integrity of the original design system.
 
-### Предпросмотр
+### Preview
 
-<!-- Ниже представлен **предварительный просмотр** сайта (_**Desktop + Mobile**, нажмите на изображение для перехода к демо_): -->
+<!-- Below you can see a **website preview** (_**Desktop + Mobile**, click the image to open the live demo_): -->
 
-Ниже представлена **интерактивная демонстрация** проекта (_нажмите на любое изображение для перехода к live&#8209;демо_):
+Below is an **interactive demonstration** of the project (_click on any preview image to open the live demo_):
 
 <div align="center">
 
-#### Демонстрация интерфейса (Desktop + Mobile) <a id="interface-preview"></a>
+#### Interface Showcase (Desktop + Mobile) <a id="interface-preview"></a>
 
-[![Демонстрация интерфейса][interface-preview-gif]](https://aleethey.github.io/Space-Tourism-Website/)
+[![Interface Showcase][interface-preview-gif]](https://aleethey.github.io/Space-Tourism-Website/)
 
 <br />
 
-#### Демонстрация адаптива (DevTools Stretch Test) <a id="adaptive-preview"></a>
+#### Adaptive Design Showcase (DevTools Stretch Test) <a id="adaptive-preview"></a>
 
-[![Демонстрация адаптива][adaptive-preview-gif]](https://aleethey.github.io/Space-Tourism-Website/)
+[![Adaptive Design Showcase][adaptive-preview-gif]](https://aleethey.github.io/Space-Tourism-Website/)
 
 </div>
 
-### Ключевые особенности
+### Key Features
 
-- **Адаптивный дизайн (Responsive Design)**: Полная адаптивность интерфейса для Desktop, Tablet и Mobile устройств реализована через каскадные медиа-запросы.
-- **Точность Pixel Perfect**: Строгое соответствие реализованной верстки исходному дизайн-макету с соблюдением всех параметров сетки и отступов.
-- **Улучшенный UI/UX**: Внедрение плавных анимаций и микро-взаимодействий для повышения интерактивности интерфейса.
-- **Методология БЭМ**: Применение системы именования `Block-Element-Modifier` для обеспечения изоляции стилей и расширяемости кода.
-- **Современный процесс сборки**: Использование современной инструментальной цепочки для расширения возможностей стандартных CSS и JavaScript.
-- **Статическая архитектура**: Проект реализован как статическое веб-приложение без использования CMS или Server-Side Rendering (SSR).
-- **Оптимизация производительности**: Высокие показатели производительности подтверждены **100/100 баллами в [Google Lighthouse](https://developer.chrome.com/docs/lighthouse/overview) в категории Performance** и **90+ по остальным метрикам**.
-- **Универсальность шаблона**: Модульная структура проекта позволяет использовать его в качестве надежного шаблона для разработки аналогичных статических решений.
-- **Кроссбраузерная стабильность CSS**: Автоматическое добавление вендорных префиксов через PostCSS + Autoprefixer обеспечивает одинаковое отображение стилей во всех [поддерживаемых браузерах](#поддерживаемые-браузеры).
+- **Responsive Design**: Comprehensive interface adaptation for Desktop, Tablet, and Mobile viewports via CSS media queries.
+- **Pixel Perfect Fidelity**: High-precision implementation ensuring 1:1 design-to-code consistency across all layouts.
+- **Enhanced UI/UX**: Implementation of smooth transitions and micro-interactions to optimize user engagement.
+- **BEM Methodology**: Utilization of `Block-Element-Modifier` naming convention for style isolation and maintainability.
+- **Modern Build Workflow**: Deployment of modern tooling to extend standard CSS/JS capabilities and streamline development.
+- **Static Architecture**: Engineered as a client-side static application without reliance on CMS or Server-Side Rendering (SSR).
+- **Performance Optimization**: Achieved a **100/100 [Google Lighthouse](https://developer.chrome.com/docs/lighthouse/overview) Performance score** and **90+ across all other benchmarks**.
+- **Template Versatility**: Clean, modular project structure designed for easy adaptation as a boilerplate for future static sites.
+- **Cross‑browser CSS Stability**: Automated vendor prefixing via PostCSS + Autoprefixer ensures consistent rendering across all [supported browsers](#supported-browsers).
 
 #### Google Lighthouse Benchmark
 
-В качестве подтверждения высоких показателей производительности в бенчмарке **Google Lighthouse**, ниже представлены результаты тестирования главной страницы (**Desktop + Mobile**):
+To confirm the high performance scores in the \***\*Google Lighthouse** benchmark, the main page test results are presented below (**Desktop + Mobile**):
 
 <div align="center">
 
@@ -159,9 +159,9 @@
 
 </div>
 
-### Используемые технологии
+### Built With
 
-Проект создан с использованием следующих инструментов и технологий:
+The project was built using the following tools and technologies:
 
 - **Environment**:
   - [![Node.js][NodeJS-logo]][NodeJS-url]
@@ -186,17 +186,17 @@
 - **Version Control**:
   - [![Git][Git-logo]][Git-url]
 
-### Структура проекта
+### Project Structure
 
-Основные каталоги и файлы проекта:
+Main directories and files:
 
 ```text
 Space-Tourism-Website/
 │
 ├── .vscode/
-│   └── tasks.json            # Файл расширения `spencerwmiles.vscode-task-buttons`
+│   └── tasks.json            # Extension file for `spencerwmiles.vscode-task-buttons`
 │
-├── docs/                     # Проектная документация
+├── docs/                     # Project documentation
 │   ├── benchmark/
 │   │   ├── lighthouse__index_desktop.avif
 │   │   └── lighthouse__index_mobile.avif
@@ -205,8 +205,8 @@ Space-Tourism-Website/
 │       ├── adaptive_design.gif
 │       └── interface.gif
 │
-├── public/                   # Скомпилированные файлы проекта и ассеты
-│   ├── assets/               # Изображения и статические ресурсы
+├── public/                   # Compiled project files and production assets
+│   ├── assets/               # Images and static resources
 │   ├── css/
 │   ├── js/
 │   │
@@ -225,24 +225,24 @@ Space-Tourism-Website/
 │   └── web-app-manifest-512x512.png
 │
 ├── src/
-│   ├── scss/                 # Исходные Sass-файлы
-│   └── ts/                   # Исходные TypeScript-файлы
+│   ├── scss/                 # Source Sass files
+│   └── ts/                   # Source TypeScript files
 │
 ├── .browserslistrc
 ├── .editorconfig
 ├── .gitignore
 ├── LICENSE
 ├── package-lock.json
-├── package.json              # Конфигурация проекта и зависимости
+├── package.json              # Project configuration and dependencies
 ├── prettier.config.mts
-├── README.EN.md
 ├── README.md
-└── tsconfig.json             # Настройки TypeScript
+├── README.ru.md
+└── tsconfig.json             # TypeScript configuration settings
 ```
 
-### Поддерживаемые браузеры
+### Supported Browsers
 
-Проект проверен на корректность отображения и стабильность работы скриптов в актуальных версиях следующих браузеров:
+The project has been tested for correct rendering and script stability in the latest stable versions of the following browsers:
 
 - [![Google Chrome][GoogleChrome-logo]][GoogleChrome-url]
 - [![Microsoft Edge][MicrosoftEdge-logo]][MicrosoftEdge-url]
@@ -251,135 +251,135 @@ Space-Tourism-Website/
 - [![Opera][Opera-logo]][Opera-url]
 
 > [!IMPORTANT]
-> Информация актуальна для версии **[1.2.0](https://github.com/aLeeTheY/Space-Tourism-Website/releases/tag/1.2.0)**. На момент проверки проект корректно отображался в последних стабильных версиях всех [указанных браузеров](#поддерживаемые-браузеры).
+> This information applies to version **[1.2.0](https://github.com/aLeeTheY/Space-Tourism-Website/releases/tag/1.2.0)**. At the time of verification, the project was rendered correctly in the latest stable versions of all [supported browsers](#supported-browsers).
 >
-> **Дата последней проверки: 5 июня 2026**
+> **Last verification date: June 5, 2026**
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- GETTING STARTED -->
 
-## Начало работы
+## Getting Started
 
-_Следуйте приведённым ниже инструкциям для сборки и запуска проекта на локальном сервере._
+_Follow the instructions below to build and run the project on a local server._
 
-### Предварительные требования
+### Prerequisites
 
-Установите [Node.js][NodeJS-url].
+Install [Node.js][NodeJS-url].
 
-Затем скачайте данный репозиторий в виде ZIP-архива или клонируйте его с помощью [Git][Git-url]:
+Then download this repository as a ZIP archive or clone it using [Git][Git-url]:
 
 ```sh
 git clone https://github.com/aLeeTheY/Space-Tourism-Website
 ```
 
-### Установка зависимостей
+### Installation
 
-Перейдите в каталог проекта и установите все необходимые зависимости:
+Navigate to the project directory and install all required dependencies:
 
 ```sh
 npm install
 ```
 
-### Сборка статических файлов
+### Build Static Files
 
-Выполните следующую команду, чтобы скомпилировать Sass и TypeScript файлы в файлы CSS и JavaScript:
+Run the following command to compile Sass and TypeScript files into CSS and JavaScript:
 
 ```sh
 npm run build:release
 ```
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-## Использование
+## Usage
 
-После завершения этапа [**Начало работы**](#начало-работы), вы можете открыть сайт вручную, запустив файл `index.html` из папки `public/` в любом поддерживаемом браузере.
+After completing the [Getting Started](#getting-started) steps, you can open the site manually by launching the `index.html` file from the `public/` folder in any supported browser.
 
-Также вы можете запустить сайт на локальном сервере (`localhost`) следующей командой:
+Alternatively, you can start the site on a local server (`localhost`) with the following command:
 
 ```sh
 npm run serve
 ```
 
-### Доступные команды
+### Available Commands
 
-В проекте используются следующие команды `npm`:
+The project uses the following `npm` commands:
 
 <div align="center">
 
-|         Command          |                                           Description                                           |
-| :----------------------: | :---------------------------------------------------------------------------------------------: |
-|     `npm run clean`      |                 Удалить папки со скомпилированными файлами CSS и JS (`rimraf`)                  |
-|    `npm run build:ts`    |                    Скомпилировать обычные JS-бандлы через `esbuild` (ES2017)                    |
-|  `npm run build:ts:min`  |             Скомпилировать минифицированные JS-бандлы с сорсмапами через `esbuild`              |
-|   `npm run build:scss`   |         Скомпилировать обычный CSS через `sass` и обработать `PostCSS` + `Autoprefixer`         |
-| `npm run build:scss:min` |    Скомпилировать минифицированный CSS с сорсмапами и обработать `PostCSS` + `Autoprefixer`     |
-|    `npm run watch:ts`    |            Отслеживать изменения TS-файлов и автоматически компилировать обычный JS             |
-|   `npm run watch:scss`   |           Отслеживать изменения SCSS-файлов и автоматически компилировать обычный CSS           |
-|     `npm run watch`      |                   Запустить вотчеры для JS и CSS параллельно (`npm-run-all`)                    |
-|  `npm run build:debug`   |                    Очистить выходные папки и собрать обычные CSS и JS файлы                     |
-| `npm run build:release`  |                Очистить выходные папки и собрать минифицированные CSS и JS файлы                |
-|     `npm run serve`      |            Запустить локальный сервер `BrowserSync` для отслеживания папки `public/`            |
-|     `npm run start`      | Выполнить сборку `build:release` и запустить локальный сервер с автоперезагрузкой (live reload) |
+|         Command          |                                    Description                                     |
+| :----------------------: | :--------------------------------------------------------------------------------: |
+|     `npm run clean`      |                 Remove compiled CSS and JS directories (`rimraf`)                  |
+|    `npm run build:ts`    |                 Compile regular JS bundles via `esbuild` (ES2017)                  |
+|  `npm run build:ts:min`  |             Compile minified JS bundles with sourcemaps via `esbuild`              |
+|   `npm run build:scss`   |    Compile regular CSS via `sass`, then process with `PostCSS` + `Autoprefixer`    |
+| `npm run build:scss:min` | Compile minified CSS with sourcemaps, then process with `PostCSS` + `Autoprefixer` |
+|    `npm run watch:ts`    |                     Watch TS files and auto-compile regular JS                     |
+|   `npm run watch:scss`   |                   Watch SCSS files and auto-compile regular CSS                    |
+|     `npm run watch`      |                Run JS and CSS watchers in parallel (`npm-run-all`)                 |
+|  `npm run build:debug`   |           Clean output directories, then build regular CSS and JS files            |
+| `npm run build:release`  |           Clean output directories, then build minified CSS and JS files           |
+|     `npm run serve`      |           Start `BrowserSync` local server watching the `public/` folder           |
+|     `npm run start`      |        Execute `build:release` and launch the local server with live reload        |
 
 </div>
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-## Сложности при разработке
+## Development Challenges
 
-- **Проектирование DOM-структуры**: Неочевидная иерархия элементов в макете потребовала дополнительного анализа для создания логичной и семантически корректной разметки.
-- **Архитектура типографики**: Реализована система Sass-миксинов для управления шрифтами. Это позволило инкапсулировать параметры текста (размер, интерлиньяж, начертание) и переиспользовать их в стилях компонентов, избегая дублирования кода и упрощая масштабирование.
-- **Архитектура Sass**: Организация многофайловой структуры стилей с четким разделением на глобальные переменные, миксины, компоненты и специфичные стили страниц.
-- **Сложность адаптивной верстки**: Управление большим количеством медиа-запросов, где различия часто сводились к 1–2 свойствам, что требовало высокой точности при отладке и проверке соответствия макету.
-- **Кастомизация tap-отклика**: Отключение нативных системных выделений для ссылок и интерактивных элементов на мобильных устройствах для устранения визуальных артефактов при клике.
-- **Исправление «липкого» hover**: Устранение бага мобильных браузеров, при котором кнопки сохраняли состояние `:hover` после нажатия или навигации назад по истории. Проблема решена через использование медиа-запроса `@media (hover: hover)`.
+- **DOM Structure Design**: The non-obvious element hierarchy in the layout required additional analysis to establish a logical and semantically correct markup structure.
+- **Typography Architecture**: Implemented a system of Sass mixins for font management. This allowed text parameters (size, line-height, weight) to be encapsulated and reused across component styles, preventing code duplication and streamlining scalability.
+- **Sass Architecture**: Organized a multi-file style structure with a clear separation of global variables, mixins, components, and page-specific styles.
+- **Responsive Layout Complexity**: Managing a large volume of media queries, where differences often came down to just 1–2 properties, demanded high precision during debugging and layout verification.
+- **Tap-Response Customization**: Disabled native system highlight overlays for links and interactive elements on mobile devices to eliminate visual artifacts upon clicking.
+- **Fixing the "Sticky" Hover Effect**: Resolved a common mobile browser bug where buttons retained their `:hover` state after being tapped or when navigating back through history. The issue was fixed by utilizing the `@media (hover: hover)` media query.
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-## Полученные навыки
+## Key Skills
 
-- **Реализация UI/UX интерфейсов**: Опыт точного переноса сложных дизайн-макетов в семантическую HTML-разметку с сохранением pixel-perfect соответствия.
-- **Архитектура стилей (БЭМ)**: Проектирование масштабируемой и поддерживаемой CSS-структуры по методологии БЭМ, исключающей конфликты специфичности селекторов.
-- **Клиентская логика (TypeScript)**: Разработка типобезопасной логики для интерактивных компонентов (табы, пагинация) с использованием TypeScript для обеспечения стабильности и читаемости кода.
-- **Адаптивная веб-верстка**: Создание отказоустойчивых адаптивных интерфейсов для многостраничных приложений с глубокой проработкой мобильного UX.
-- **Оптимизация загрузки страниц**: Повышение скорости отрисовки (LCP) через внедрение формата `.webp`, умеренное сжатие ресурсов с минимальной потерей качества и использование неблокирующей загрузки скриптов (`async`/`defer`).
-- **Организация рабочего процесса (Workflow)**: Профессиональное ведение Git-репозитория, работа с ветками, управление зависимостями через `npm` и документирование архитектуры проекта.
+- **UI/UX Implementation**: Gained experience in accurately translating complex design layouts into semantic HTML markup while maintaining pixel-perfect fidelity.
+- **Style Architecture (BEM)**: Designed a scalable and maintainable CSS structure using the BEM methodology, effectively eliminating selector specificity conflicts.
+- **Client-Side Logic (TypeScript)**: Developed type-safe logic for interactive components (tabs, pagination) using TypeScript to ensure code stability and readability.
+- **Responsive Web Design**: Created resilient responsive interfaces for multi-page applications with a deep focus on mobile UX.
+- **Page Load Optimization**: Improved loading performance (LCP) by adopting the `.webp` format, applying balanced asset compression with minimal quality loss, and leveraging non-blocking script loading (`async`/`defer`).
+- **Workflow Organization**: Developed professional skills in Git repository management, branching workflows, handling dependencies via `npm`, and documenting project architecture.
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- ROADMAP -->
 
-## Дорожная карта
+## Roadmap
 
-- [x] Разработка HTML-документов и стилизация страниц:
+- [x] HTML document development and page styling:
   - [x] `index.html`
   - [x] `destination.html`
   - [x] `crew.html`
   - [x] `technology.html`
-- [x] Реализация интерактивной логики табов и пагинации на TypeScript
-- [x] Внедрение адаптивности для планшетных устройств (**Tablet**)
-- [x] Внедрение адаптивности для мобильных устройств (**Mobile**)
-- [x] Верификация соответствия результата дизайн-макету (**Quality Assurance**)
-- [x] Подготовка технической документации и `README.md`
+- [x] Implementation of interactive tabs and pagination logic in TypeScript
+- [x] Integration of responsiveness for tablet devices (**Tablet**)
+- [x] Integration of responsiveness for mobile devices (**Mobile**)
+- [x] Verification of design layout compliance (**Quality Assurance**)
+- [x] Preparation of technical documentation and `README.md`
 
-Полный список планируемых функций и известных проблем доступен в разделе [Issues][issues-url].
+The full list of planned features and known issues is available in the [Issues][issues-url] section.
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- LICENSE -->
 
-## Лицензия
+## License
 
 Copyright © 2025 [aLeeTheY](https://github.com/aLeeTheY)
 <br/>
-Проект распространяется по лицензии [MIT][license-url]. Смотрите файл `LICENSE` для получения подробной информации.
+Distributed under the [MIT][license-url] License. See `LICENSE` file for more information.
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- CONTACT -->
 
-## Контакты
+## Contact
 
 <!-- [![GitHub][GitHub-logo]](https://github.com/aLeeTheY)
 [![Telegram][Telegram-logo]](https://t.me/aLeeTheY)
@@ -391,13 +391,13 @@ Telegram: [@aLeeTheY](https://t.me/aLeeTheY)
 <br/>
 Email: [aleethey@gmail.com](mailto:aleethey@gmail.com)
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- ACKNOWLEDGMENTS -->
 
-## Благодарности
+## Acknowledgments
 
-[aLeeTheY](https://github.com/aLeeTheY) выражает благодарность разработчикам и сообществам следующих проектов:
+[aLeeTheY](https://github.com/aLeeTheY) expresses gratitude to the developers and communities of the following projects:
 
 - [Figma](https://www.figma.com/)
 - [Visual Studio Code](https://code.visualstudio.com/)
@@ -419,9 +419,9 @@ Email: [aleethey@gmail.com](mailto:aleethey@gmail.com)
 - [autoprefixer](https://github.com/postcss/autoprefixer)
 - [browserslist](https://github.com/browserslist/browserslist)
 
-Без этих инструментов разработка данного проекта была бы **невозможна**.
+Without these tools, the development of this project would have been **impossible**.
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
