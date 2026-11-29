@@ -1,5 +1,5 @@
-@use "../base/colors";
-@use "../base/typography";
+@use '../base/colors';
+@use '../base/typography';
 
 .tab-panel {
     display: inline-flex;
@@ -12,8 +12,8 @@
 
     &__tab {
         display: none;
-        flex-direction: column;
 
+        flex-direction: column;
         row-gap: 40px;
 
         &.active {

@@ -1,4 +1,4 @@
-@use "../base/typography";
+@use '../base/typography';
 
 .additional-info-block {
     display: inline-flex;
@@ -36,7 +36,7 @@
         &__text {
             @include typography.tp-6;
 
-            font-family: "Bellefair", serif !important;
+            font-family: 'Bellefair', serif !important;
             font-weight: typography.$regular !important;
             font-style: normal !important;
 

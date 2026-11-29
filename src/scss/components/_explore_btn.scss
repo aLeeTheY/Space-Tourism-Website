@@ -1,5 +1,5 @@
-@use "../base/colors";
-@use "../base/typography";
+@use '../base/colors';
+@use '../base/typography';
 
 .explore-btn {
     @include typography.tp-4--dark-blue;
@@ -29,13 +29,14 @@
 
     // cursor: url("../../../public/assets/images/icons/pointer/pointer.svg") 3 0, auto;
     cursor:
-        url("../../assets/images/icons/pointer/pointer.svg") 3 0,
+        url('../../assets/images/icons/pointer/pointer.svg') 3 0,
         auto;
 
     &::before {
+        will-change: transform, background-color, color;
         position: absolute;
 
-        content: "";
+        content: '';
 
         width: 272px;
         height: auto;
@@ -55,9 +56,9 @@
         border-radius: 50%;
         background-color: rgba($color: colors.$color__white, $alpha: 0);
 
-        will-change: width, background-color, color;
+        transform-origin: center center;
         transition:
-            width 0.3s ease-in-out,
+            transform 0.3s ease-in-out,
             background-color 0.3s ease-in-out;
 
         z-index: 0;
@@ -68,7 +69,8 @@
             @include typography.tp-4--dark-blue--half-opacity;
 
             &::before {
-                width: calc(272px + 88px * 2);
+                // width: calc(272px + 88px * 2);
+                transform: translate(-50%, -50%) scale(1.647);
                 background-color: rgba($color: colors.$color__white, $alpha: 10%);
             }
         }
@@ -79,7 +81,8 @@
             @include typography.tp-4--dark-blue--half-opacity;
 
             &::before {
-                width: calc(272px + 88px * 2);
+                // width: calc(272px + 88px * 2);
+                transform: translate(-50%, -50%) scale(1.647);
                 background-color: rgba($color: colors.$color__white, $alpha: 10%);
             }
         }
@@ -88,17 +91,17 @@
 
 //? --- TABLET + MOBILE ---
 //? -----------------------
-@media (max-width: 1439px) {
-    .explore-btn {
-        transition: color 0.1s ease-out;
+// @media (max-width: 1439px) {
+//     .explore-btn {
+//         transition: color 0.1s ease-out;
 
-        &::before {
-            transition:
-                width 0.1s ease-out,
-                background-color 0.1s ease-out;
-        }
-    }
-}
+//         &::before {
+//             transition:
+//                 transform 0.1s ease-out,
+//                 background-color 0.1s ease-out;
+//         }
+//     }
+// }
 
 //? --- MOBILE ---
 //? --------------
@@ -113,7 +116,8 @@
         @media (hover: hover) {
             &:hover {
                 &::before {
-                    width: calc(144px + 88px * 2);
+                    // width: calc(144px + 88px * 2);
+                    transform: translate(-50%, -50%) scale(2.222);
                 }
             }
         }
@@ -121,7 +125,8 @@
         @media (hover: none) {
             &:active {
                 &::before {
-                    width: calc(144px + 88px * 2);
+                    // width: calc(144px + 88px * 2);
+                    transform: translate(-50%, -50%) scale(2.222);
                 }
             }
         }

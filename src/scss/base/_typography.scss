@@ -1,4 +1,4 @@
-@use "./colors";
+@use './colors';
 
 //? --- Font weights variables
 //? --------------------------
@@ -17,7 +17,7 @@ $extrablack: 950;
 //? -----------------
 
 @mixin tp-1 {
-    font-family: "Bellefair", serif;
+    font-family: 'Bellefair', serif;
     font-weight: $regular;
     font-style: normal;
 
@@ -43,7 +43,7 @@ $extrablack: 950;
 //? -----------------
 
 @mixin tp-2 {
-    font-family: "Bellefair", serif;
+    font-family: 'Bellefair', serif;
     font-weight: $regular;
     font-style: normal;
 
@@ -75,7 +75,7 @@ $extrablack: 950;
 //? -----------------
 
 @mixin tp-3 {
-    font-family: "Bellefair", serif;
+    font-family: 'Bellefair', serif;
     font-weight: $regular;
     font-style: normal;
 
@@ -107,7 +107,7 @@ $extrablack: 950;
 //? -----------------
 
 @mixin tp-4 {
-    font-family: "Bellefair", serif;
+    font-family: 'Bellefair', serif;
     font-weight: $regular;
     font-style: normal;
 
@@ -156,7 +156,7 @@ $extrablack: 950;
 //? -----------------
 
 @mixin tp-5 {
-    font-family: "Barlow Condensed", sans-serif;
+    font-family: 'Barlow Condensed', sans-serif;
     font-weight: $regular;
     font-style: normal;
 
@@ -197,7 +197,7 @@ $extrablack: 950;
 //? -----------------
 
 @mixin tp-6 {
-    font-family: "Bellefair", serif;
+    font-family: 'Bellefair', serif;
     font-weight: $regular;
     font-style: normal;
 
@@ -215,7 +215,7 @@ $extrablack: 950;
     //? --- MOBILE ---
     //? --------------
     @media (max-width: 767px) {
-        font-family: "Barlow Condensed", sans-serif;
+        font-family: 'Barlow Condensed', sans-serif;
         font-weight: $regular;
         font-style: normal;
 
@@ -233,7 +233,7 @@ $extrablack: 950;
 //? -----------------
 
 @mixin tp-7 {
-    font-family: "Barlow Condensed", sans-serif;
+    font-family: 'Barlow Condensed', sans-serif;
     font-weight: $regular;
     font-style: normal;
 
@@ -258,7 +258,7 @@ $extrablack: 950;
 //? -----------------
 
 @mixin tp-8 {
-    font-family: "Barlow Condensed", sans-serif;
+    font-family: 'Barlow Condensed', sans-serif;
     font-weight: $regular;
     font-style: normal;
 
@@ -297,7 +297,7 @@ $extrablack: 950;
 //? -----------------
 
 @mixin tp-9 {
-    font-family: "Barlow", sans-serif;
+    font-family: 'Barlow', sans-serif;
     font-weight: $regular;
     font-style: normal;
 

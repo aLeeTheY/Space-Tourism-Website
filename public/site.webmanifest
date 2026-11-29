@@ -1,6 +1,6 @@
 {
-    "name": "Space Tourism",
-    "short_name": "Space Tour",
+    "name": "Space Tourism Website",
+    "short_name": "STW",
     "icons": [
         {
             "src": "./web-app-manifest-192x192.png",
@@ -15,7 +15,7 @@
             "purpose": "maskable"
         }
     ],
-    "theme_color": "0b0d17",
-    "background_color": "0b0d17",
+    "theme_color": "#0b0d17",
+    "background_color": "#0b0d17",
     "display": "standalone"
 }

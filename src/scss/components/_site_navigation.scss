@@ -1,6 +1,6 @@
-@use "../base/colors";
-@use "../base/typography";
-@use "../utilities/spacing";
+@use '../base/colors';
+@use '../base/typography';
+@use '../utilities/spacing';
 
 .site-navigation {
     box-sizing: content-box;
@@ -52,7 +52,7 @@
         // cursor: pointer;
         // cursor: url("../../../public/assets/images/icons/pointer/pointer.svg") 3 0, auto;
         cursor:
-            url("../../assets/images/icons/pointer/pointer.svg") 3 0,
+            url('../../assets/images/icons/pointer/pointer.svg') 3 0,
             auto;
 
         &::before {
@@ -64,7 +64,7 @@
         }
 
         &::after {
-            content: "";
+            content: '';
 
             position: absolute;
 
@@ -136,6 +136,7 @@
 //? --------------
 @media (max-width: 767px) {
     .site-navigation {
+        z-index: 2;
         position: fixed;
 
         top: 0;
@@ -150,10 +151,8 @@
 
         row-gap: 48px;
 
-        z-index: 2;
-
-        will-change: right;
-        transition: right 0.2s ease-out;
+        will-change: transform;
+        transition: transform 0.3s ease-in-out;
 
         &__list {
             flex-direction: column;
@@ -197,12 +196,8 @@
             }
         }
 
-        // &.opened {
-        //     right: 0;
-        // }
-
         &:target {
-            right: 0;
+            transform: translateX(-100%);
         }
 
         &__close-menu-btn {

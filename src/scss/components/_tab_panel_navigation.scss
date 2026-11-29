@@ -1,5 +1,5 @@
-@use "../base/colors";
-@use "../base/typography";
+@use '../base/colors';
+@use '../base/typography';
 
 .tab-panel-navigation {
     display: inline-block;
@@ -25,13 +25,13 @@
 
         // cursor: url("../../../public/assets/images/icons/pointer/pointer.svg") 3 0, auto;
         cursor:
-            url("../../assets/images/icons/pointer/pointer.svg") 3 0,
+            url('../../assets/images/icons/pointer/pointer.svg') 3 0,
             auto;
 
         &::after {
             position: absolute;
 
-            content: "";
+            content: '';
 
             left: 0;
             right: 0;

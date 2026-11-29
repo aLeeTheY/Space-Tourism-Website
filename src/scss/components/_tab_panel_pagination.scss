@@ -1,5 +1,5 @@
-@use "../base/colors";
-@use "../base/typography";
+@use '../base/colors';
+@use '../base/typography';
 
 .tab-panel-pagination {
     // display: inline-block;
@@ -27,7 +27,7 @@
 
         // cursor: url("../../../public/assets/images/icons/pointer/pointer.svg") 3 0, auto;
         cursor:
-            url("../../assets/images/icons/pointer/pointer.svg") 3 0,
+            url('../../assets/images/icons/pointer/pointer.svg') 3 0,
             auto;
 
         // @media (hover: none) {
@@ -87,7 +87,7 @@
 
             // cursor: url("../../../public/assets/images/icons/pointer/pointer.svg") 3 0, auto;
             cursor:
-                url("../../assets/images/icons/pointer/pointer.svg") 3 0,
+                url('../../assets/images/icons/pointer/pointer.svg') 3 0,
                 auto;
 
             // @media (hover: none) {

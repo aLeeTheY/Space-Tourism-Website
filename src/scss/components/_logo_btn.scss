@@ -1,5 +1,5 @@
-@use "../base/colors";
-@use "../utilities/spacing";
+@use '../base/colors';
+@use '../utilities/spacing';
 
 .logo-btn {
     position: relative;
@@ -15,16 +15,18 @@
 
     // cursor: url("../../../public/assets/images/icons/pointer/pointer.svg") 3 0, auto;
     cursor:
-        url("../../assets/images/icons/pointer/pointer.svg") 3 0,
+        url('../../assets/images/icons/pointer/pointer.svg') 3 0,
         auto;
 
     &__img {
-        min-width: fit-content;
-        min-height: fit-content;
+        aspect-ratio: 1 / 1;
+
+        width: fit-content;
+        height: auto;
     }
 
     &::after {
-        content: "";
+        content: '';
 
         position: absolute;
 
