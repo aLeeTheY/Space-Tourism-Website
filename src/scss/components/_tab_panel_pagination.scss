@@ -25,9 +25,8 @@
         will-change: opacity;
         transition: opacity 0.3s ease-in-out;
 
-        // cursor: url("../../../public/assets/images/icons/pointer/pointer.svg") 3 0, auto;
         cursor:
-            url('../../assets/images/icons/pointer/pointer.svg') 3 0,
+            url('../assets/images/icons/pointer/pointer.svg') 3 0,
             auto;
 
         // @media (hover: none) {
@@ -85,9 +84,8 @@
 
             opacity: 100%;
 
-            // cursor: url("../../../public/assets/images/icons/pointer/pointer.svg") 3 0, auto;
             cursor:
-                url('../../assets/images/icons/pointer/pointer.svg') 3 0,
+                url('../assets/images/icons/pointer/pointer.svg') 3 0,
                 auto;
 
             // @media (hover: none) {
