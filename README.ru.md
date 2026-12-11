@@ -1,192 +1,231 @@
 <!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
 
-<a id="readme-top"></a>
+<span id="readme-top"></span>
 
-<!--
-*** Thanks for checking out the Best-README-Template. If you have a suggestion
-*** that would make this better, please fork the repo and create a pull request
-*** or simply open an issue with the tag "enhancement".
-*** Don't forget to give the project a star!
-*** Thanks again! Now go create something AMAZING! :D
--->
-
-<!-- PROJECT SHIELDS -->
-<!--
-*** I'm using markdown "reference style" links for readability.
-*** Reference links are enclosed in brackets [ ] instead of parentheses ( ).
-*** See the bottom of this document for the declaration of the reference variables
-*** for contributors-url, forks-url, etc. This is an optional, concise syntax you may use.
-*** https://www.markdownguide.org/basic-syntax/#reference-style-links
--->
+<!-- ! --- REPO SHIELDS --->
+<!-- ! ---------------- --->
 
 <div align="center">
 
-[![Contributors][contributors-shield]][contributors-url]
-[![Forks][forks-shield]][forks-url]
-[![Stargazers][stars-shield]][stars-url]
-[![Issues][issues-shield]][issues-url]
-[![MIT License][license-shield]][license-url]
+[![Contributors][contributors-shield]][contributors-url] [![Forks][forks-shield]][forks-url] [![Stargazers][stars-shield]][stars-url] [![Issues][issues-shield]][issues-url] [![License][license-shield]][license-url]
 
-![GitHub Last Commit][last-commit-shield]
-![GitHub Repo Size][repo-size-shield]
+![GitHub Last Commit][last-commit-shield] ![GitHub Repo Size][repo-size-shield]
+
+[![English](https://img.shields.io/badge/English-indigo?style=for-the-badge)](README.md) [![Русский](https://img.shields.io/badge/Русский-purple?style=for-the-badge)](README.ru.md)
 
 </div>
 
-<!-- PROJECT LOGO -->
+<!-- ! --- REPO HEADER --->
+<!-- ! --------------- --->
+
 <br />
 <div align="center">
   <h1 align="center">Space Tourism Website</h1>
 
   <p align="center">
-    🚀 Многостраничный веб-сайт для компании космического туризма с адаптивным дизайном.
+    🚀 Многостраничный адаптивный сайт для компании космического туризма с вкладками и пагинацией.
     <br />
     <br />
-    <a href="https://www.frontendmentor.io/challenges/space-tourism-multipage-website-gRWj1URZ3">Дизайн (макет)</a>
+    <img src="docs/assets/00__repo_cover.png" alt="Обложка репозитория" width="100%" />
+    <hr />
+    <b><a href="https://aleethey.github.io/Space-Tourism-Website/">Демо</a></b>
     &middot;
-    <a href="https://aleethey.github.io/Space-Tourism-Website/">Демо</a>
-    &middot;
-    <a href="https://github.com/aLeeTheY/Space-Tourism-Website/issues/new?labels=bug&template=bug-report---.md">Сообщить об ошибке</a>
+    <b><a href="https://github.com/aLeeTheY/Space-Tourism-Website/issues/new?labels=bug">Сообщить об ошибке</a></b>
+    <hr />
   </p>
-
-[![Русский](https://img.shields.io/badge/Русский-blue)](README.ru.md)
-[![English](https://img.shields.io/badge/English-blue)](README.md)
-
 </div>
 
-<!-- TABLE OF CONTENTS -->
-<br />
+<!-- ! --- TABLE OF CONTENTS --->
+<!-- ! --------------------- --->
+
 <details>
-  <summary>Содержание</summary>
+  <summary>📦 Содержание</summary>
   <ol>
     <li>
-      <a href="#о-проекте">О проекте</a>
+      <a href="#about-the-project">ℹ️ О проекте</a>
       <ul>
-        <li><a href="#дизайн">Дизайн</a></li>
+        <li><a href="#design">🎨 Дизайн</a></li>
         <li>
-          <a href="#предпросмотр">Предпросмотр</a>
+          <a href="#showcase">🎬 Демонстрация работы</a>
           <ul>
-            <li><a href="#interface-preview">Демонстрация интерфейса (Desktop + Mobile)</a></li>
-            <li><a href="#adaptive-preview">Демонстрация адаптива (DevTools Stretch Test)</a></li>
+            <li><a href="#website-walkthrough">🖥️📱 Обзор интерфейса</a></li>
+            <li><a href="#responsive-design-demo">📐 Демонстрация адаптивности</a></li>
           </ul>
         </li>
-        <li>
-          <a href="#ключевые-особенности">Ключевые особенности</a>
-          <ul>
-            <li><a href="#google-lighthouse-benchmark">Google Lighthouse Benchmark</a></li>
-          </ul>
-        </li>
-        <li><a href="#используемые-технологии">Используемые технологии</a></li>
-        <li><a href="#структура-проекта">Структура проекта</a></li>
-        <li><a href="#поддерживаемые-браузеры">Поддерживаемые браузеры</a></li>
+        <li><a href="#key-features">✨ Ключевые особенности</a></li>
+        <li><a href="#built-with">🧰 Используемые технологии</a></li>
+        <li><a href="#project-structure">📂 Структура проекта</a></li>
+        <li><a href="#supported-browsers">🌐 Поддерживаемые браузеры</a></li>
       </ul>
     </li>
     <li>
-      <a href="#начало-работы">Начало работы</a>
+      <a href="#quick-start">🚀 Начало работы</a>
       <ul>
-        <li><a href="#предварительные-требования">Предварительные требования</a></li>
-        <li><a href="#установка-зависимостей">Установка зависимостей</a></li>
-        <li><a href="#сборка-статических-файлов">Сборка статических файлов</a></li>
+        <li><a href="#prerequisites">📋 Предварительные требования</a></li>
+        <li><a href="#installation">📥 Установка зависимостей</a></li>
+        <li><a href="#build-launch">⚙️ Сборка и запуск</a></li>
       </ul>
     </li>
-    <li>
-      <a href="#использование">Использование</a>
-      <ul>
-        <li><a href="#доступные-команды">Доступные команды</a></li>
-      </ul>
-    </li>
-    <li><a href="#сложности-при-разработке">Сложности при разработке</a></li>
-    <li><a href="#полученные-навыки">Полученные навыки</a></li>
-    <li><a href="#дорожная-карта">Дорожная карта</a></li>
-    <li><a href="#лицензия">Лицензия</a></li>
-    <li><a href="#контакты">Контакты</a></li>
-    <li><a href="#благодарности">Благодарности</a></li>
+    <li><a href="#usage">💡 Использование</a></li>
+    <li><a href="#development-challenges">🧠 Сложности при разработке</a></li>
+    <li><a href="#key-skills">📈 Полученные навыки</a></li>
+    <li><a href="#license">📄 Лицензия</a></li>
+    <li><a href="#contact">🤝 Контакты</a></li>
+    <li><a href="#acknowledgments">💖 Благодарности</a></li>
   </ol>
 </details>
 
-<!-- ABOUT THE PROJECT -->
+<!-- ! --- ABOUT THE PROJECT --->
+<!-- ! --------------------- --->
 
-## О проекте
+## ℹ️ О проекте <span id="about-the-project"></span>
 
-Основная цель проекта — разработка многостраничного адаптивного веб-сайта для отработки архитектурных подходов с использованием **Sass** и **TypeScript**.
+Многостраничный адаптивный сайт, созданный на SCSS и TypeScript, без сторонних UI-фреймворков и CMS. Вёрстка выполнена по методологии БЭМ, стили организованы с использованием модифицированного [паттерна 7-1](https://openclassrooms.edu/en/courses/5625786-produce-maintainable-css-with-sass/5723581-use-the-7-1-pattern-for-a-manageable-codebase), а адаптивность реализована через медиа-запросы SCSS. Логика переключения вкладок и пагинации написана на TypeScript без использования внешних библиотек.
 
-Проект реализован без применения сторонних UI-фреймворков или CMS с акцентом на создание чистой и масштабируемой кодовой базы. **Sass** задействован для модульной организации стилей, а **TypeScript** обеспечивает типобезопасную клиентскую логику управления интерфейсными состояниями (переключение вкладок, интерактивная пагинация и навигация).
+<p align="right">(<a href="#readme-top">наверх</a>)</p>
 
-### Дизайн
+<!-- ! --- DESIGN --->
+<!-- ! ---------- --->
 
-Визуальная составляющая базируется на макете [**Space Tourism**](https://www.frontendmentor.io/challenges/space-tourism-multipage-website-gRWj1URZ3) от платформы [**Frontend Mentor**](https://www.frontendmentor.io/). Ключевой задачей была высокоточная (**Pixel Perfect**) реализация интерфейса и его адаптация под различные разрешения экранов с сохранением целостности исходной дизайн-системы.
+### 🎨 Дизайн <a id="design"></a>
 
-### Предпросмотр
+Визуальная составляющая базируется на макете [**Space Tourism**](https://www.frontendmentor.io/challenges/space-tourism-multipage-website-gRWj1URZ3) от платформы [**Frontend Mentor**](https://www.frontendmentor.io/).
 
-<!-- Ниже представлен **предварительный просмотр** сайта (_**Desktop + Mobile**, нажмите на изображение для перехода к демо_): -->
+<p align="right">(<a href="#readme-top">наверх</a>)</p>
 
-Ниже представлена **интерактивная демонстрация** проекта (_нажмите на любое изображение для перехода к live&#8209;демо_):
+<!-- ! --- DEMO / SHOWCASE --->
+<!-- ! ------------------- --->
+
+### 🎬 Демонстрация работы <span id="showcase"></span>
+
+Видеодемонстрация проекта представлена ниже _(нажмите на любое изображение для перехода к live-демо)_:
 
 <div align="center">
 
-#### Демонстрация интерфейса (Desktop + Mobile) <a id="interface-preview"></a>
+#### 🖥️📱 Обзор интерфейса (Desktop + Mobile) <span id="website-walkthrough"></span>
 
-[![Демонстрация интерфейса][interface-preview-gif]](https://aleethey.github.io/Space-Tourism-Website/)
+[![Обзор интерфейса][01-website-walkthrough]](https://aleethey.github.io/Space-Tourism-Website/)
 
-<br />
+<p align="right">(<a href="#readme-top">наверх</a>)</p>
 
-#### Демонстрация адаптива (DevTools Stretch Test) <a id="adaptive-preview"></a>
+#### 📐 Демонстрация адаптивности (DevTools Stretch Test) <span id="responsive-design-demo"></span>
 
-[![Демонстрация адаптива][adaptive-preview-gif]](https://aleethey.github.io/Space-Tourism-Website/)
+[![Демонстрация адаптивности][02-responsive-design-demo]](https://aleethey.github.io/Space-Tourism-Website/)
+
+<p align="right">(<a href="#readme-top">наверх</a>)</p>
 
 </div>
 
-### Ключевые особенности
+<!-- ! --- KEY FEATURES --->
+<!-- ! ---------------- --->
 
-- **Адаптивный дизайн (Responsive Design)**: Полная адаптивность интерфейса для Desktop, Tablet и Mobile устройств реализована через каскадные медиа-запросы.
-- **Точность Pixel Perfect**: Строгое соответствие реализованной верстки исходному дизайн-макету с соблюдением всех параметров сетки и отступов.
-- **Улучшенный UI/UX**: Внедрение плавных анимаций и микро-взаимодействий для повышения интерактивности интерфейса.
-- **Методология БЭМ**: Применение системы именования `Block-Element-Modifier` для обеспечения изоляции стилей и расширяемости кода.
-- **Современный процесс сборки**: Использование современной инструментальной цепочки для расширения возможностей стандартных CSS и JavaScript.
-- **Статическая архитектура**: Проект реализован как статическое веб-приложение без использования CMS или Server-Side Rendering (SSR).
-- **Оптимизация производительности**: Высокие показатели производительности подтверждены **100/100 баллами в [Google Lighthouse](https://developer.chrome.com/docs/lighthouse/overview) в категории Performance** и **90+ по остальным метрикам**.
-- **Универсальность шаблона**: Модульная структура проекта позволяет использовать его в качестве надежного шаблона для разработки аналогичных статических решений.
-- **Кроссбраузерная стабильность CSS**: Автоматическое добавление вендорных префиксов через PostCSS + Autoprefixer обеспечивает одинаковое отображение стилей во всех [поддерживаемых браузерах](#поддерживаемые-браузеры).
+### ✨ Ключевые особенности <span id="key-features"></span>
 
-#### Google Lighthouse Benchmark
+- 🖥️ **Адаптивный дизайн**: интерфейс корректно отображается на десктопных, планшетных и мобильных устройствах.
+- 🎯 **Pixel Perfect**: строгое соответствие вёрстки исходному дизайн-макету.
+- ✨ **Интерактивные элементы**: на некоторых страницах с помощью TypeScript реализованы переключение вкладок и пагинация.
+- 🧩 **Методология БЭМ**: применение системы именования `Block-Element-Modifier` при вёрстке.
+- ⚡ **Оптимизация загрузки**: использование изображений формата `.webp`.
+- 🌐 **Кроссбраузерный CSS**: Autoprefixer на основе списка браузеров из `.browserslistrc` автоматически добавляет вендорные префиксы, обеспечивая одинаковое отображение стилей в целевых браузерах.
 
-В качестве подтверждения высоких показателей производительности в бенчмарке **Google Lighthouse**, ниже представлены результаты тестирования главной страницы (**Desktop + Mobile**):
+#### ⚡ Google Lighthouse Benchmark <a id="google-lighthouse-benchmark"></a>
+
+Ниже представлены результаты тестирования в бенчмарке **Google Lighthouse** для десктопной и мобильной версий:
 
 <div align="center">
 
-|                               Desktop                                |                               Mobile                               |
+|                          🖥️ Desktop Version                          |                         📱 Mobile Version                          |
 | :------------------------------------------------------------------: | :----------------------------------------------------------------: |
-| ![Lighthouse Desktop](docs/benchmark/lighthouse__index_desktop.avif) | ![Lighthouse Mobile](docs/benchmark/lighthouse__index_mobile.avif) |
+| ![Lighthouse Desktop](docs/assets/benchmark/lighthouse__desktop.png) | ![Lighthouse Mobile](docs/assets/benchmark/lighthouse__mobile.png) |
 
 </div>
 
-### Используемые технологии
+<p align="right">(<a href="#readme-top">наверх</a>)</p>
 
-Проект создан с использованием следующих инструментов и технологий:
+<!-- ! --- BUILT WITH --->
+<!-- ! -------------- --->
 
-- **Environment**:
-  - [![Node.js][NodeJS-logo]][NodeJS-url]
-    - [![npm][Npm-logo]][Npm-url]
+### 🧰 Используемые технологии <span id="built-with"></span>
 
-- **Frontend**:
-  - [![HTML][HTML-logo]][HTML-url]
-  - [![Sass][Sass-logo]][Sass-url]
-  - [![TypeScript][TypeScript-logo]][TypeScript-url]
+_Для удобства вся информация разбита по категориям._
 
-- **Build Tools**:
-  - [![esbuild][esbuild-logo]][esbuild-url]
-  - [![BrowserSync][BrowserSync-logo]][BrowserSync-url]
-  - [![PostCSS][PostCSS-logo]][PostCSS-url]
-    - [![Autoprefixer][Autoprefixer-logo]][Autoprefixer-url]
-      - [![Browserslist][Browserslist-logo]][Browserslist-url]
+<!-- <details>
+<summary>🧩 Архитектура и паттерны</summary>
 
-- **Code Quality**:
-  - [![EditorConfig][EditorConfig-logo]][EditorConfig-url]
-  - [![Prettier][Prettier-logo]][Prettier-url]
+- [![MVVM][MVVM-logo]][MVVM-url] <sup>— архитектурный шаблон для разделения интерфейса и логики (Model-View-ViewModel)</sup>
+- [![MVVM Command Pattern][MVVMCommandPattern-logo]][MVVMCommandPattern-url] <sup>— поведенческий паттерн для инкапсуляции действий приложения в команды</sup>
 
-- **Version Control**:
-  - [![Git][Git-logo]][Git-url]
+</details> -->
 
-### Структура проекта
+<details>
+<summary>🎨 Фронтенд</summary>
+
+- [![HTML][HTML-logo]][HTML-url] <sup>— язык разметки для структурирования контента</sup>
+- [![Sass][Sass-logo]][Sass-url] <sup>— CSS-препроцессор для стилей</sup>
+- [![TypeScript][TypeScript-logo]][TypeScript-url] <sup>— статически типизированный язык для разработки клиентской логики</sup>
+
+</details>
+
+<!-- <details>
+<summary>⚙️ Backend (бизнес-логика)</summary>
+
+- [![C#][C#-logo]][C#-url] <sup>— основной язык разработки приложения</sup>
+- [![.NET Framework 4.8][DNF48-logo]][DNF48-url] <sup>— платформа выполнения приложения</sup>
+- [![Entity Framework][EntityFramework-logo]][EntityFramework-url] <sup>— ORM для работы с базой данных через объекты C#</sup>
+- [![NLog][NLog-logo]][NLog-url] <sup>— библиотека для логирования событий приложения</sup>
+
+</details>
+
+<details>
+<summary>💾 База данных</summary>
+
+- [![SQLite][SQLite-logo]][SQLite-url] <sup>— легковесная встраиваемая реляционная база данных</sup>
+
+</details> -->
+
+<details>
+<summary>📦 Сборка</summary>
+
+- [![Node.js][NodeJS-logo]][NodeJS-url] <sup>— программная среда для выполнения JavaScript-кода</sup>
+  - [![npm][npm-logo]][npm-url] <sup>— менеджер пакетов и зависимостей</sup>
+- [![PostCSS][PostCSS-logo]][PostCSS-url] <sup>— постобработка и оптимизация CSS-стилей</sup>
+  - [![Autoprefixer][Autoprefixer-logo]][Autoprefixer-url] <sup>— плагин PostCSS для автоматического добавления вендорных префиксов на основе Browserslist</sup>
+  - [![Browserslist][Browserslist-logo]][Browserslist-url] <sup>— список целевых браузеров и их минимальных версий</sup>
+- [![esbuild][esbuild-logo]][esbuild-url] <sup>— сборщик и минификатор JavaScript / TypeScript</sup>
+
+</details>
+
+<details>
+<summary>📝 Стиль кода и форматирование</summary>
+
+- [![EditorConfig][EditorConfig-logo]][EditorConfig-url] <sup>— единый стиль кода для различных редакторов</sup>
+- [![Prettier][Prettier-logo]][Prettier-url] <sup>— автоматическое форматирование кода</sup>
+
+</details>
+
+<details>
+<summary>🌿 Контроль версий и хостинг репозитория</summary>
+
+- [![Git][Git-logo]][Git-url] <sup>— система контроля версий</sup>
+- [![GitHub][GitHub-logo]][GitHub-url] <sup>— платформа для хранения кода и публикации релизов</sup>
+- [![GitHub Pages][GithubPages-logo]][GithubPages-url] <sup>— статический хостинг для демонстрационной версии сайта</sup>
+
+</details>
+
+<details>
+<summary>🖥️ Инструменты разработки</summary>
+
+- [![Figma][Figma-logo]][Figma-url] <sup>— инструмент для работы с дизайн-макетами</sup>
+- [![Visual Studio Code][VSCode-logo]][VSCode-url] <sup>— редактор кода</sup>
+
+</details>
+
+<p align="right">(<a href="#readme-top">наверх</a>)</p>
+
+<!-- ! --- PROJECT STRUCTURE --->
+<!-- ! --------------------- --->
+
+### 📂 Структура проекта <span id="project-structure"></span>
 
 Основные каталоги и файлы проекта:
 
@@ -194,21 +233,22 @@
 Space-Tourism-Website/
 │
 ├── .vscode/
-│   └── tasks.json            # Файл расширения `spencerwmiles.vscode-task-buttons`
+│   ├── settings.json
+│   └── tasks.json                            # Файл расширения `spencerwmiles.vscode-task-buttons`
 │
-├── docs/                     # Проектная документация
-│   ├── benchmark/
-│   │   ├── lighthouse__index_desktop.avif
-│   │   └── lighthouse__index_mobile.avif
-│   │
-│   └── preview/
-│       ├── adaptive_design.gif
-│       └── interface.gif
+├── docs/                                     # Проектная документация
+│   └── assets/
+│       ├── benchmark/
+│       │   ├── lighthouse__desktop.png
+│       │   └── lighthouse__mobile.png
+│       │
+│       ├── 00__repo_cover.png
+│       ├── 01__website_walkthrough.gif
+│       ├── 02__responsive_design_demo.gif
+│       └── commands.txt
 │
-├── public/                   # Скомпилированные файлы проекта и ассеты
-│   ├── assets/               # Изображения и статические ресурсы
-│   ├── css/
-│   ├── js/
+├── public/                                   # Папка для публичных (и компилируемых) файлов проекта
+│   ├── assets/                               # Изображения и статические ресурсы
 │   │
 │   ├── apple-touch-icon.png
 │   ├── crew.html
@@ -225,24 +265,29 @@ Space-Tourism-Website/
 │   └── web-app-manifest-512x512.png
 │
 ├── src/
-│   ├── scss/                 # Исходные Sass-файлы
-│   └── ts/                   # Исходные TypeScript-файлы
+│   ├── scss/                                 # Исходные SCSS-файлы
+│   └── ts/                                   # Исходные TypeScript-файлы
 │
 ├── .browserslistrc
 ├── .editorconfig
 ├── .gitignore
 ├── LICENSE
 ├── package-lock.json
-├── package.json              # Конфигурация проекта и зависимости
+├── package.json                              # Конфигурация проекта и зависимости
 ├── prettier.config.mts
 ├── README.md
 ├── README.ru.md
-└── tsconfig.json             # Настройки TypeScript
+└── tsconfig.json                             # Настройки TypeScript
 ```
 
-### Поддерживаемые браузеры
+<p align="right">(<a href="#readme-top">наверх</a>)</p>
 
-Проект проверен на корректность отображения и стабильность работы скриптов в актуальных версиях следующих браузеров:
+<!-- ! --- SUPPORTED BROWSERS --->
+<!-- ! ---------------------- --->
+
+### 🌐 Поддерживаемые браузеры <a id="supported-browsers"></a>
+
+Сайт проверен на корректность отображения в следующих браузерах:
 
 - [![Google Chrome][GoogleChrome-logo]][GoogleChrome-url]
 - [![Microsoft Edge][MicrosoftEdge-logo]][MicrosoftEdge-url]
@@ -251,55 +296,66 @@ Space-Tourism-Website/
 - [![Opera][Opera-logo]][Opera-url]
 
 > [!IMPORTANT]
-> Информация актуальна для версии **[1.2.0](https://github.com/aLeeTheY/Space-Tourism-Website/releases/tag/1.2.0)**. На момент проверки проект корректно отображался в последних стабильных версиях всех [указанных браузеров](#поддерживаемые-браузеры).
+> Проверено в последних стабильных версиях указанных выше браузеров на момент релиза **[1.2.0](https://github.com/aLeeTheY/Space-Tourism-Website/releases/tag/1.2.0)**.
 >
 > **Дата последней проверки: 5 июня 2026**
 
 <p align="right">(<a href="#readme-top">наверх</a>)</p>
 
-<!-- GETTING STARTED -->
+<!-- ! --- QUICK START --->
+<!-- ! --------------- --->
 
-## Начало работы
+## 🚀 Начало работы <span id="quick-start"></span>
 
 _Следуйте приведённым ниже инструкциям для сборки и запуска проекта на локальном сервере._
 
-### Предварительные требования
+### 📋 Предварительные требования <a id="prerequisites"></a>
 
-Установите [Node.js][NodeJS-url].
+1. Установите [Node.js][NodeJS-url].
 
-Затем скачайте данный репозиторий в виде ZIP-архива или клонируйте его с помощью [Git][Git-url]:
+2. Скачайте данный репозиторий в виде ZIP-архива или клонируйте его с помощью [Git][Git-url] и перейдите в каталог проекта:
 
-```sh
+```powershell
 git clone https://github.com/aLeeTheY/Space-Tourism-Website
+cd Space-Tourism-Website/
 ```
 
-### Установка зависимостей
+### 📥 Установка зависимостей <a id="installation"></a>
 
-Перейдите в каталог проекта и установите все необходимые зависимости:
+Находясь в каталоге проекта установите все необходимые зависимости:
 
 ```sh
 npm install
 ```
 
-### Сборка статических файлов
+### ⚙️ Сборка и запуск <a id="build-launch"></a>
 
-Выполните следующую команду, чтобы скомпилировать Sass и TypeScript файлы в файлы CSS и JavaScript:
+Вы можете собрать проект, выполнив одну из следующих команд:
 
 ```sh
+# сборка в development конфигурации
+npm run build:debug
+
+# сборка в production конфигурации
 npm run build:release
 ```
 
 <p align="right">(<a href="#readme-top">наверх</a>)</p>
 
-## Использование
+<!-- ! --- USAGE --->
+<!-- ! --------- --->
 
-После завершения этапа [**Начало работы**](#начало-работы), вы можете открыть сайт вручную, запустив файл `index.html` из папки `public/` в любом поддерживаемом браузере.
+## 💡 Использование <span id="usage"></span>
 
-Также вы можете запустить сайт на локальном сервере (`localhost`) следующей командой:
+После завершения этапа "[**Начало работы**](#quick-start)" вы можете открыть сайт, запустив файл `index.html` из папки `public/` в своём браузере.
+
+Также вы можете просмотреть сайт на локальном сервере, выполнив следующую команду:
 
 ```sh
 npm run serve
 ```
+
+После запуска сервера сайт автоматически откроется в браузере по умолчанию.
 
 ### Доступные команды
 
@@ -307,124 +363,114 @@ npm run serve
 
 <div align="center">
 
-|         Command          |                                           Description                                           |
-| :----------------------: | :---------------------------------------------------------------------------------------------: |
-|     `npm run clean`      |                 Удалить папки со скомпилированными файлами CSS и JS (`rimraf`)                  |
-|    `npm run build:ts`    |                    Скомпилировать обычные JS-бандлы через `esbuild` (ES2017)                    |
-|  `npm run build:ts:min`  |             Скомпилировать минифицированные JS-бандлы с сорсмапами через `esbuild`              |
-|   `npm run build:scss`   |         Скомпилировать обычный CSS через `sass` и обработать `PostCSS` + `Autoprefixer`         |
-| `npm run build:scss:min` |    Скомпилировать минифицированный CSS с сорсмапами и обработать `PostCSS` + `Autoprefixer`     |
-|    `npm run watch:ts`    |            Отслеживать изменения TS-файлов и автоматически компилировать обычный JS             |
-|   `npm run watch:scss`   |           Отслеживать изменения SCSS-файлов и автоматически компилировать обычный CSS           |
-|     `npm run watch`      |                   Запустить вотчеры для JS и CSS параллельно (`npm-run-all`)                    |
-|  `npm run build:debug`   |                    Очистить выходные папки и собрать обычные CSS и JS файлы                     |
-| `npm run build:release`  |                Очистить выходные папки и собрать минифицированные CSS и JS файлы                |
-|     `npm run serve`      |            Запустить локальный сервер `BrowserSync` для отслеживания папки `public/`            |
-|     `npm run start`      | Выполнить сборку `build:release` и запустить локальный сервер с автоперезагрузкой (live reload) |
+|         Команда          |                                                            Описание                                                            |
+| :----------------------: | :----------------------------------------------------------------------------------------------------------------------------: |
+|     `npm run clean`      |                                 Удалить папки со скомпилированными файлами CSS и JS (`rimraf`)                                 |
+|    `npm run build:ts`    |                       Скомпилировать несжатые файлы JavaScript через `esbuild` (с генерацией sourcemap)                        |
+|  `npm run build:ts:min`  |                                     Скомпилировать сжатые файлы JavaScript через `esbuild`                                     |
+|   `npm run build:scss`   | Скомпилировать несжатые файлы CSS через `sass`, затем обработать с помощью `PostCSS` и `Autoprefixer` (с генерацией sourcemap) |
+| `npm run build:scss:min` |              Скомпилировать сжатые файлы CSS через `sass`, затем обработать с помощью `PostCSS` и `Autoprefixer`               |
+|   `npm run watch:scss`   |                      Отслеживать изменения SCSS-файлов и пересобирать несжатые файлы CSS через `chokidar`                      |
+|    `npm run watch:ts`    |                   Отслеживать изменения TS-файлов и пересобирать несжатые файлы JavaScript через `chokidar`                    |
+|     `npm run watch`      |                        Запустить процессы отслеживания изменений SCSS и TS параллельно (`npm-run-all`)                         |
+|  `npm run build:debug`   |                                   Очистить выходные папки и собрать несжатые файлы CSS и JS                                    |
+| `npm run build:release`  |                                    Очистить выходные папки и собрать сжатые файлы CSS и JS                                     |
+|     `npm run serve`      |                      Запустить локальный сервер `BrowserSync` с отслеживанием изменений в папке `public/`                      |
+|     `npm run start`      |                  Выполнить сборку `build:release` и запустить локальный сервер с автоматической перезагрузкой                  |
 
 </div>
 
 <p align="right">(<a href="#readme-top">наверх</a>)</p>
 
-## Сложности при разработке
+<!-- ! --- DEVELOPMENT CHALLENGES --->
+<!-- ! -------------------------- --->
 
-- **Проектирование DOM-структуры**: Неочевидная иерархия элементов в макете потребовала дополнительного анализа для создания логичной и семантически корректной разметки.
-- **Архитектура типографики**: Реализована система Sass-миксинов для управления шрифтами. Это позволило инкапсулировать параметры текста (размер, интерлиньяж, начертание) и переиспользовать их в стилях компонентов, избегая дублирования кода и упрощая масштабирование.
-- **Архитектура Sass**: Организация многофайловой структуры стилей с четким разделением на глобальные переменные, миксины, компоненты и специфичные стили страниц.
-- **Сложность адаптивной верстки**: Управление большим количеством медиа-запросов, где различия часто сводились к 1–2 свойствам, что требовало высокой точности при отладке и проверке соответствия макету.
-- **Кастомизация tap-отклика**: Отключение нативных системных выделений для ссылок и интерактивных элементов на мобильных устройствах для устранения визуальных артефактов при клике.
-- **Исправление «липкого» hover**: Устранение бага мобильных браузеров, при котором кнопки сохраняли состояние `:hover` после нажатия или навигации назад по истории. Проблема решена через использование медиа-запроса `@media (hover: hover)`.
+## 🧠 Сложности при разработке <span id="development-challenges"></span>
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
-
-## Полученные навыки
-
-- **Реализация UI/UX интерфейсов**: Опыт точного переноса сложных дизайн-макетов в семантическую HTML-разметку с сохранением pixel-perfect соответствия.
-- **Архитектура стилей (БЭМ)**: Проектирование масштабируемой и поддерживаемой CSS-структуры по методологии БЭМ, исключающей конфликты специфичности селекторов.
-- **Клиентская логика (TypeScript)**: Разработка типобезопасной логики для интерактивных компонентов (табы, пагинация) с использованием TypeScript для обеспечения стабильности и читаемости кода.
-- **Адаптивная веб-верстка**: Создание отказоустойчивых адаптивных интерфейсов для многостраничных приложений с глубокой проработкой мобильного UX.
-- **Оптимизация загрузки страниц**: Повышение скорости отрисовки (LCP) через внедрение формата `.webp`, умеренное сжатие ресурсов с минимальной потерей качества и использование неблокирующей загрузки скриптов (`async`/`defer`).
-- **Организация рабочего процесса (Workflow)**: Профессиональное ведение Git-репозитория, работа с ветками, управление зависимостями через `npm` и документирование архитектуры проекта.
+- **Размещение контента для вкладок и пагинации**: переключение блоков на JavaScript требует, чтобы весь контент уже был в HTML-документе. Поэтому все блоки были размечены заранее, переключение выполняется через JavaScript.
+- **Дублирование параметров текста**: без единой точки управления размеры, межстрочный интервал и начертание пришлось бы прописывать в каждом компоненте. Поэтому общие свойства были вынесены в SCSS-миксины и переиспользованы в стилях компонентов.
+- **Удержание структуры при большом объёме файлов**: в процессе вёрстки накапливается много файлов, классов и DOM-элементов — держать в голове все связи между компонентами и их медиа-запросами становится физически тяжело, что требует от исполнителя предельной концентрации внимания при внесении изменений, иначе есть риск допустить ошибку.
+- **Отключение автоопределения на iOS**: мета-тег `format-detection` (`telephone=no, date=no, address=no, email=no`) отключает автоматическое распознавание телефонов, дат, адресов и e-mail, из-за которого iOS превращал их в кликабельные ссылки с системной стилизацией.
+- **Залипание `:hover` на сенсорных экранах**: на сенсорных экранах состояние `:hover` не сбрасывается после касания — поэтому стили наведения были ограничены медиа-запросом `@media (hover: hover)`.
 
 <p align="right">(<a href="#readme-top">наверх</a>)</p>
 
-<!-- ROADMAP -->
+<!-- ! --- KEY SKILLS --->
+<!-- ! -------------- --->
 
-## Дорожная карта
+## 📈 Полученные навыки <span id="key-skills"></span>
 
-- [x] Разработка HTML-документов и стилизация страниц:
-  - [x] `index.html`
-  - [x] `destination.html`
-  - [x] `crew.html`
-  - [x] `technology.html`
-- [x] Реализация интерактивной логики табов и пагинации на TypeScript
-- [x] Внедрение адаптивности для планшетных устройств (**Tablet**)
-- [x] Внедрение адаптивности для мобильных устройств (**Mobile**)
-- [x] Верификация соответствия результата дизайн-макету (**Quality Assurance**)
-- [x] Подготовка технической документации и `README.md`
-
-Полный список планируемых функций и известных проблем доступен в разделе [Issues][issues-url].
+- **Адаптивная вёрстка**: получены навыки работы с медиа-запросами CSS.
+- **Паттерн 7-1**: освоен принцип организации структуры папок со стилями для удобства поддержки проекта.
+- **Методология БЭМ**: изучение принципов БЭМ и применение их на практике.
+- **Интерактивные компоненты на TypeScript**: переключение вкладок и пагинация реализованы на TypeScript без использования сторонних библиотек.
+- **Оптимизация загрузки страниц**: изображения в формате `.webp`, минификация файлов CSS и JavaScript (при сборке `production` конфигурации).
 
 <p align="right">(<a href="#readme-top">наверх</a>)</p>
 
-<!-- LICENSE -->
+<!-- ! --- LICENSE --->
+<!-- ! ----------- --->
 
-## Лицензия
+## 📄 Лицензия <span id="license"></span>
 
-Copyright © 2025 [aLeeTheY](https://github.com/aLeeTheY)
-<br/>
-Проект распространяется по лицензии [MIT][license-url]. Смотрите файл `LICENSE` для получения подробной информации.
+Copyright © 2025–2026 [aLeeTheY](https://github.com/aLeeTheY)
+
+Проект распространяется по лицензии [**MIT**](https://mit-license.org/).<br />Смотрите файл [`LICENSE`][license-url] для получения подробной информации.
 
 <p align="right">(<a href="#readme-top">наверх</a>)</p>
 
-<!-- CONTACT -->
+<!-- ! --- CONTACT --->
+<!-- ! ----------- --->
 
-## Контакты
+## 🤝 Контакты <span id="contact"></span>
 
 <!-- [![GitHub][GitHub-logo]](https://github.com/aLeeTheY)
 [![Telegram][Telegram-logo]](https://t.me/aLeeTheY)
 [![Gmail][Gmail-logo]](mailto:aleethey@gmail.com) -->
 
-GitHub: [aLeeTheY](https://github.com/aLeeTheY)
-<br/>
-Telegram: [@aLeeTheY](https://t.me/aLeeTheY)
-<br/>
-Email: [aleethey@gmail.com](mailto:aleethey@gmail.com)
+GitHub: [aLeeTheY](https://github.com/aLeeTheY) <br/> Telegram: [@aLeeTheY](https://t.me/aLeeTheY) <br/> Email: [aleethey@gmail.com](mailto:aleethey@gmail.com)
 
 <p align="right">(<a href="#readme-top">наверх</a>)</p>
 
-<!-- ACKNOWLEDGMENTS -->
+<!-- ! --- ACKNOWLEDGMENTS --->
+<!-- ! ------------------- --->
 
-## Благодарности
+## 💖 Благодарности <span id="acknowledgments"></span>
 
 [aLeeTheY](https://github.com/aLeeTheY) выражает благодарность разработчикам и сообществам следующих проектов:
 
+- [Frontend Mentor](https://www.frontendmentor.io/) (за дизайн-макет **[Space Tourism](https://www.frontendmentor.io/challenges/space-tourism-multipage-website-gRWj1URZ3)**)
 - [Figma](https://www.figma.com/)
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [Sass](https://sass-lang.com/)
 - [TypeScript](https://www.typescriptlang.org/)
 - [Node.js](https://nodejs.org/)
 - [Npm](https://www.npmjs.com/)
-- [Git](https://git-scm.com/)
-- [GitHub](https://github.com/)
-- [Chocolatey](https://chocolatey.org/)
-- [FFmpeg](https://www.ffmpeg.org/)
-- [gifsicle](https://github.com/kohler/gifsicle)
-- [Chrome DevTools](https://developer.chrome.com/docs/devtools)
-- [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview)
-- [Browsersync](https://browsersync.io/)
-- [EditorConfig](https://editorconfig.org/)
-- [Prettier](https://prettier.io/)
 - [PostCSS](https://postcss.org/)
 - [autoprefixer](https://github.com/postcss/autoprefixer)
 - [browserslist](https://github.com/browserslist/browserslist)
+- [EditorConfig](https://editorconfig.org/)
+- [Prettier](https://prettier.io/)
+- [Browsersync](https://browsersync.io/)
+- [Git](https://git-scm.com/)
+- [GitHub](https://github.com/)
+- [Shields.io](https://shields.io/)
+- [Custom Icon Badges](https://github.com/DenverCoder1/custom-icon-badges)
+- [Chocolatey](https://chocolatey.org/)
+- [FFmpeg](https://www.ffmpeg.org/)
+- [gifsicle](https://github.com/kohler/gifsicle)
+- [ezgif.com](https://ezgif.com/)
+- [Chrome DevTools](https://developer.chrome.com/docs/devtools)
+- [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview)
 
 Без этих инструментов разработка данного проекта была бы **невозможна**.
 
 <p align="right">(<a href="#readme-top">наверх</a>)</p>
 
-<!-- MARKDOWN LINKS & IMAGES -->
-<!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
+<!-- ! --- MARKDOWN LINKS --->
+<!-- ! ------------------ --->
+
+<!-- * shields --->
 
 [contributors-shield]: https://img.shields.io/github/contributors/aLeeTheY/Space-Tourism-Website.svg?style=for-the-badge
 [contributors-url]: https://github.com/aLeeTheY/Space-Tourism-Website/graphs/contributors
@@ -434,23 +480,27 @@ Email: [aleethey@gmail.com](mailto:aleethey@gmail.com)
 [stars-url]: https://github.com/aLeeTheY/Space-Tourism-Website/stargazers
 [issues-shield]: https://img.shields.io/github/issues/aLeeTheY/Space-Tourism-Website.svg?style=for-the-badge
 [issues-url]: https://github.com/aLeeTheY/Space-Tourism-Website/issues
-[license-shield]: https://img.shields.io/github/license/aLeeTheY/Space-Tourism-Website.svg?style=for-the-badge
-[license-url]: https://github.com/aLeeTheY/Space-Tourism-Website/blob/main/LICENSE
 [last-commit-shield]: https://img.shields.io/github/last-commit/aLeeTheY/Space-Tourism-Website?style=for-the-badge
 [repo-size-shield]: https://img.shields.io/github/repo-size/aLeeTheY/Space-Tourism-Website?style=for-the-badge
+[license-shield]: https://img.shields.io/github/license/aLeeTheY/Space-Tourism-Website.svg?style=for-the-badge
+[license-url]: https://github.com/aLeeTheY/Space-Tourism-Website/blob/master/LICENSE
+
+<!-- * technologies | main --->
+
 [HTML-logo]: https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white&style=for-the-badge
 [HTML-url]: https://html.spec.whatwg.org/
 [Sass-logo]: https://img.shields.io/badge/Sass-C69?logo=sass&logoColor=fff&style=for-the-badge
 [Sass-url]: https://sass-lang.com/
 [TypeScript-logo]: https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff&style=for-the-badge
 [TypeScript-url]: https://www.typescriptlang.org/
-[Git-logo]: https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff&style=for-the-badge
-[Git-url]: https://git-scm.com/
+
+<!-- * technologies | build --->
+
 [NodeJS-logo]: https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white&style=for-the-badge
 [NodeJS-url]: https://nodejs.org/
-[Npm-logo]: https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=fff&style=for-the-badge
-[Npm-url]: https://www.npmjs.com/
-[PostCSS-logo]: https://img.shields.io/badge/PostCSS-DD3A0A?style=for-the-badge&logo=postcss&logoColor=white
+[npm-logo]: https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=fff&style=for-the-badge
+[npm-url]: https://www.npmjs.com/
+[PostCSS-logo]: https://img.shields.io/badge/PostCSS-%23DD3A0A.svg?style=for-the-badge&logo=postcss&logoColor=white
 [PostCSS-url]: https://postcss.org/
 [Autoprefixer-logo]: https://img.shields.io/badge/Autoprefixer-DD3A0A?style=for-the-badge&logo=autoprefixer&logoColor=white
 [Autoprefixer-url]: https://github.com/postcss/autoprefixer
@@ -458,12 +508,69 @@ Email: [aleethey@gmail.com](mailto:aleethey@gmail.com)
 [Browserslist-url]: https://github.com/browserslist/browserslist
 [esbuild-logo]: https://img.shields.io/badge/esbuild-%23FFCF00.svg?style=for-the-badge&logo=esbuild&logoColor=black
 [esbuild-url]: https://esbuild.github.io/
-[BrowserSync-logo]: https://custom-icon-badges.demolab.com/badge/BrowserSync-F24747?logo=browsersync-white&style=for-the-badge
-[BrowserSync-url]: https://browsersync.io/
-[Prettier-logo]: https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black
-[Prettier-url]: https://prettier.io/
+
+<!-- * technologies | url only --->
+
+<!-- [Python-url]: https://www.python.org/ -->
+
+<!-- * architecture & patterns --->
+
+<!-- [MVVM-logo]: https://custom-icon-badges.demolab.com/badge/MVVM-1f1f1f?&style=for-the-badge&logoColor=white
+[MVVM-url]: https://learn.microsoft.com/en-us/dotnet/architecture/maui/mvvm
+[MVVMCommandPattern-logo]: https://custom-icon-badges.demolab.com/badge/MVVM%20Command%20Pattern-1f1f1f?&style=for-the-badge&logoColor=white
+[MVVMCommandPattern-url]: https://learn.microsoft.com/en-us/archive/msdn-magazine/2013/may/mvvm-commands-relaycommands-and-eventtocommand -->
+
+<!-- * linters & code format --->
+
 [EditorConfig-logo]: https://custom-icon-badges.demolab.com/badge/EditorConfig-010101?logo=editorconfig&style=for-the-badge
 [EditorConfig-url]: https://editorconfig.org/
+
+<!-- [ESLint-logo]: https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white
+[ESLint-url]: https://eslint.org/
+[Stylelint-logo]: https://custom-icon-badges.demolab.com/badge/Stylelint-1b1b1d?logo=stylelint&style=for-the-badge
+[Stylelint-url]: https://stylelint.io/ -->
+
+[Prettier-logo]: https://img.shields.io/badge/prettier-F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black
+[Prettier-url]: https://prettier.io/
+
+<!-- [Commitlint-logo]: https://custom-icon-badges.demolab.com/badge/Commitlint-1b1b1f?logo=commitlint&style=for-the-badge
+[Commitlint-url]: https://commitlint.js.org/
+[LintStaged-logo]: https://custom-icon-badges.demolab.com/badge/Lint--Staged-ffffff?logo=lintstaged&style=for-the-badge
+[LintStaged-url]: https://github.com/lint-staged/lint-staged
+[Husky-logo]: https://custom-icon-badges.demolab.com/badge/Husky-607d8b?logo=husky-vscode&style=for-the-badge
+[Husky-url]: https://typicode.github.io/husky/ -->
+
+<!-- [esbuild-logo]: https://img.shields.io/badge/esbuild-%23FFCF00.svg?style=for-the-badge&logo=esbuild&logoColor=black
+[esbuild-url]: https://esbuild.github.io/ -->
+
+<!-- [Playwright-logo]: https://custom-icon-badges.demolab.com/badge/Playwright-242526?logo=playwright&style=for-the-badge
+[Playwright-url]: https://playwright.dev/ -->
+
+<!-- * cli tools --->
+
+<!-- [ffmpeg-logo]: https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=for-the-badge&labelColor=171717&logoColor=5cb85c
+[ffmpeg-url]: https://ffmpeg.org/
+[FoundryToolsCLI-logo]: https://custom-icon-badges.demolab.com/badge/Foundry%20Tools%20CLI-000000?logo=foundry-tools-cli&style=for-the-badge
+[FoundryToolsCLI-url]: https://github.com/ftCLI/FoundryTools-CLI -->
+
+<!-- * ide & workspace --->
+
+[VSCode-logo]: https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0d1014?logo=vscode&logoColor=white&style=for-the-badge
+[VSCode-url]: https://code.visualstudio.com/
+[Figma-logo]: https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white
+[Figma-url]: https://www.figma.com/
+
+<!-- * version control --->
+
+[Git-logo]: https://img.shields.io/badge/git-F05033?style=for-the-badge&logo=git&logoColor=white
+[Git-url]: https://git-scm.com/
+[GitHub-logo]: https://img.shields.io/badge/github-121011?style=for-the-badge&logo=github&logoColor=white
+[GitHub-url]: https://github.com/
+[GithubPages-logo]: https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white
+[GithubPages-url]: https://pages.github.com/
+
+<!-- * browsers --->
+
 [Opera-logo]: https://img.shields.io/badge/Opera-FF1B2D?logo=Opera&logoColor=white&style=for-the-badge
 [Opera-url]: https://www.opera.com/
 [GoogleChrome-logo]: https://img.shields.io/badge/Google%20Chrome-4285F4?logo=GoogleChrome&logoColor=white&style=for-the-badge
@@ -474,24 +581,15 @@ Email: [aleethey@gmail.com](mailto:aleethey@gmail.com)
 [Firefox-url]: https://www.firefox.com/
 [Yandex-logo]: https://custom-icon-badges.demolab.com/badge/Yandex%20Browser-F03911?logo=yandex-browser&style=for-the-badge
 [Yandex-url]: https://browser.yandex.com/
-[interface-preview-gif]: docs/preview/interface.gif
-[adaptive-preview-gif]: docs/preview/adaptive_design.gif
 
-<!-- ! 🚀 ┌──────────────────────────────────────┐ -->
-<!-- ! 🚀 │       GIF MERGE & OPTIMIZATION       │ -->
-<!-- ! 🚀 └──────────────────────────────────────┘ -->
-<!-- ! ⚠️ WARNING: Input GIFs must have the EXACT SAME HEIGHT, or FFmpeg will fail! -->
+<!-- * contacts --->
 
-<!-- * 🛠️ STEP 1: HORIZONTAL MERGE (FFmpeg) -->
-<!-- * ffmpeg -i desktop.gif -i mobile.gif -filter_complex "[0]pad=iw+12:ih:0:0:color=0x00000000[left];[left][1]hstack,fps=20,split[x][z];[x]palettegen=stats_mode=diff[p];[z][p]paletteuse=dither=bayer:bayer_scale=3" combined.gif -->
+<!-- [GitHub-logo]: https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white
+[Telegram-logo]: https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white
+[Gmail-logo]: https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white -->
 
-<!-- * Under the hood: -->
-<!-- * 💡 [0]pad=iw+12 -> adds a 12px transparent gap between GIFs -->
-<!-- * 💡 hstack       -> stacks horizontally (use vstack for vertical) -->
-<!-- * 💡 fps=20       -> caps the framerate -->
+<!-- ! --- MARKDOWN ASSETS --->
+<!-- ! ------------------- --->
 
-<!-- ? ⚡ STEP 2: COMPRESSION (Gifsicle) -->
-<!-- ? gifsicle -O3 combined.gif -o combined_optimized.gif -->
-
-<!-- ? Under the hood: -->
-<!-- ? 💡 -O3 -> enables maximum optimization level (drastically drops file size) -->
+[01-website-walkthrough]: docs/assets/01__website_walkthrough.gif
+[02-responsive-design-demo]: docs/assets/02__responsive_design_demo.gif
