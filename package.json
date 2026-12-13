@@ -1,7 +1,7 @@
 {
     "name": "space-tourism-website",
     "version": "1.2.0",
-    "description": "🚀 Multi-page website for the Space Tourism company with responsive layout.",
+    "description": "🚀 Multi-page responsive website for a space tourism company with tabs and pagination.",
     "private": true,
     "homepage": "https://github.com/aLeeTheY/Space-Tourism-Website#readme",
     "repository": {
