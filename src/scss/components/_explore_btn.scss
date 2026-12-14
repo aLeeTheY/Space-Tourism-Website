@@ -63,6 +63,11 @@
         z-index: 0;
     }
 
+    &:focus-visible {
+        outline: 3px dashed #fff;
+        outline-offset: 7px;
+    }
+
     @media (hover: hover) {
         &:hover {
             @include typography.tp-4--dark-blue--half-opacity;

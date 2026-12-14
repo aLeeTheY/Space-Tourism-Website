@@ -2,9 +2,7 @@
 @use '../utilities/spacing';
 
 .close-menu-btn {
-    // &__input {
-    //     display: none;
-    // }
+    display: none;
 
     -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
     -webkit-tap-highlight-color: transparent;
@@ -18,5 +16,18 @@
         aspect-ratio: 24 / 21;
 
         line-height: 0;
+    }
+
+    &:focus-visible {
+        outline: 3px dashed #fff;
+        outline-offset: 7px;
+    }
+}
+
+//? --- MOBILE ---
+//? --------------
+@media (max-width: 767px) {
+    .close-menu-btn {
+        display: block;
     }
 }

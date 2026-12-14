@@ -3,7 +3,7 @@
 
 .menu-btn {
     display: none;
-    padding-right: 24px;
+    margin-right: 24px;
 
     // &__input {
     //     display: none;
@@ -19,6 +19,11 @@
         aspect-ratio: 24 / 21;
 
         line-height: 0;
+    }
+
+    &:focus-visible {
+        outline: 3px dashed #fff;
+        outline-offset: 7px;
     }
 }
 

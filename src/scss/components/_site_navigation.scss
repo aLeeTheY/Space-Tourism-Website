@@ -77,8 +77,10 @@
             transition: background-color 0.3s ease-in-out;
         }
 
-        // @media (hover: none) {
-        // }
+        &:focus-visible {
+            outline: 3px dashed #fff;
+            outline-offset: 7px;
+        }
 
         @media (hover: hover) {
             &:hover {

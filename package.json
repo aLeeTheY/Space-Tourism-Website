@@ -51,7 +51,7 @@
         "build:debug": "npm-run-all --serial clean build:scss build:ts",
         "build:release": "npm-run-all --serial clean build:scss:min build:ts:min",
         "__SERVER__": "",
-        "serve": "browser-sync start --server \"public\" --files \"public/**/*\"",
+        "serve": "browser-sync start --server \"public\" --files \"public/**/*\" --no-inject-changes",
         "start": "npm-run-all --serial build:release serve"
     }
 }

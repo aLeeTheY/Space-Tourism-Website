@@ -17,33 +17,32 @@
     &__button {
         width: 15px;
         aspect-ratio: 1 / 1;
-
         border-radius: 50%;
-        background-color: colors.$color__white;
-        opacity: 17.44%;
 
-        will-change: opacity;
-        transition: opacity 0.3s ease-in-out;
+        background-color: colors.$color__pagination-button;
+        transition: background-color 0.3s ease-in-out;
 
         cursor:
             url('../assets/images/icons/pointer/pointer.svg') 3 0,
             auto;
 
-        // @media (hover: none) {
-        // }
+        &:focus-visible {
+            outline: 3px dashed #fff;
+            outline-offset: 7px;
+        }
 
         @media (hover: hover) {
             &:hover {
-                opacity: 50%;
+                background-color: colors.$color__pagination-button--hover;
             }
         }
 
         &:active {
-            opacity: 65%;
+            background-color: colors.$color__pagination-button--active;
         }
 
         &.active {
-            opacity: 100%;
+            background-color: colors.$color__pagination-button--checked;
         }
     }
 
@@ -88,8 +87,10 @@
                 url('../assets/images/icons/pointer/pointer.svg') 3 0,
                 auto;
 
-            // @media (hover: none) {
-            // }
+            &:focus-visible {
+                outline: 3px dashed #fff;
+                outline-offset: 7px;
+            }
 
             @media (hover: hover) {
                 &:hover {
@@ -119,7 +120,7 @@
 @media (max-width: 1439px) {
     .tab-panel-pagination {
         &__button {
-            transition: opacity 0.1s ease-out;
+            transition: background-color 0.1s ease-out;
         }
 
         &--technology {

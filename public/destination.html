@@ -24,25 +24,27 @@
     </head>
     <body class="body body--destination">
         <header class="header">
-            <a href="./index.html" class="logo-btn">
-                <img class="logo-btn__img" src="./assets/images/icons/logo.svg" alt="Logo icon" />
+            <a href="./index.html" class="logo-btn" aria-label="Go to Home page">
+                <img class="logo-btn__img" src="./assets/images/icons/logo.svg" alt="" />
             </a>
-            <nav class="site-navigation" id="site-navigation">
+            <a href="#site-navigation" class="menu-btn" aria-label="Open menu">
+                <img class="menu-btn__img" src="./assets/images/icons/menu.svg" alt="" />
+            </a>
+            <nav class="site-navigation" id="site-navigation" aria-label="Website pages selection">
                 <div class="site-navigation__close-menu-btn">
-                    <a href="#" class="close-menu-btn">
-                        <img class="close-menu-btn__img" src="./assets/images/icons/menu_close.svg" alt="Menu close button" />
+                    <a href="#" class="close-menu-btn" aria-label="Close menu">
+                        <img class="close-menu-btn__img" src="./assets/images/icons/menu_close.svg" alt="" />
                     </a>
                 </div>
                 <ol class="site-navigation__list">
                     <li class="site-navigation__item"><a href="./index.html" class="site-navigation__link">Home</a></li>
-                    <li class="site-navigation__item"><a href="#!" class="site-navigation__link active">Destination</a></li>
+                    <li class="site-navigation__item">
+                        <a href="#!" class="site-navigation__link active" aria-current="page">Destination</a>
+                    </li>
                     <li class="site-navigation__item"><a href="./crew.html" class="site-navigation__link">Crew</a></li>
                     <li class="site-navigation__item"><a href="./technology.html" class="site-navigation__link">Technology</a></li>
                 </ol>
             </nav>
-            <a href="#site-navigation" class="menu-btn">
-                <img class="menu-btn__img" src="./assets/images/icons/menu.svg" alt="Hamburger menu button" />
-            </a>
         </header>
         <main class="wrapper wrapper--destination">
             <section class="destination">
@@ -78,7 +80,7 @@
                             alt="Titan" />
                     </div>
                     <div class="tab-panel">
-                        <nav class="tab-panel-navigation">
+                        <nav class="tab-panel-navigation" aria-label="Planets selection">
                             <ul class="tab-panel-navigation__list" role="tablist">
                                 <li class="tab-panel-navigation__item" role="presentation">
                                     <button
@@ -131,7 +133,7 @@
                             </ul>
                         </nav>
 
-                        <div id="mId__moon-tab" data-tab-name="moon" role="tabpanel" tabindex="0" class="tab-panel__tab active">
+                        <div id="mId__moon-tab" data-tab-name="moon" role="tabpanel" class="tab-panel__tab active">
                             <div class="tab-panel__text-group">
                                 <h2 class="tab-panel__title">MOON</h2>
                                 <p class="tab-panel__text">
@@ -141,16 +143,16 @@
                                 </p>
                             </div>
                             <hr class="tab-panel__separator" />
-                            <div class="tab-panel__additional-info">
+                            <dl class="tab-panel__additional-info">
                                 <div class="additional-info-block">
-                                    <h2 class="additional-info-block__title">AVG. DISTANCE</h2>
-                                    <p class="additional-info-block__text">384,400 KM</p>
+                                    <dt class="additional-info-block__title">AVG. DISTANCE</dt>
+                                    <dd class="additional-info-block__text">384,400 KM</dd>
                                 </div>
                                 <div class="additional-info-block">
-                                    <h2 class="additional-info-block__title">EST. TRAVEL TIME</h2>
-                                    <p class="additional-info-block__text">3 DAYS</p>
+                                    <dt class="additional-info-block__title">EST. TRAVEL TIME</dt>
+                                    <dd class="additional-info-block__text">3 DAYS</dd>
                                 </div>
-                            </div>
+                            </dl>
                         </div>
 
                         <div id="mId__mars-tab" data-tab-name="mars" role="tabpanel" class="tab-panel__tab">
@@ -162,16 +164,16 @@
                                 </p>
                             </div>
                             <hr class="tab-panel__separator" />
-                            <div class="tab-panel__additional-info">
+                            <dl class="tab-panel__additional-info">
                                 <div class="additional-info-block">
-                                    <h2 class="additional-info-block__title">AVG. DISTANCE</h2>
-                                    <p class="additional-info-block__text">225 MIL. KM</p>
+                                    <dt class="additional-info-block__title">AVG. DISTANCE</dt>
+                                    <dd class="additional-info-block__text">225 MIL. KM</dd>
                                 </div>
                                 <div class="additional-info-block">
-                                    <h2 class="additional-info-block__title">EST. TRAVEL TIME</h2>
-                                    <p class="additional-info-block__text">9 MONTHS</p>
+                                    <dt class="additional-info-block__title">EST. TRAVEL TIME</dt>
+                                    <dd class="additional-info-block__text">9 MONTHS</dd>
                                 </div>
-                            </div>
+                            </dl>
                         </div>
 
                         <div id="mId__europa-tab" data-tab-name="europa" role="tabpanel" class="tab-panel__tab">
@@ -185,16 +187,16 @@
                             </div>
 
                             <hr class="tab-panel__separator" />
-                            <div class="tab-panel__additional-info">
+                            <dl class="tab-panel__additional-info">
                                 <div class="additional-info-block">
-                                    <h2 class="additional-info-block__title">AVG. DISTANCE</h2>
-                                    <p class="additional-info-block__text">628 MIL. KM</p>
+                                    <dt class="additional-info-block__title">AVG. DISTANCE</dt>
+                                    <dd class="additional-info-block__text">628 MIL. KM</dd>
                                 </div>
                                 <div class="additional-info-block">
-                                    <h2 class="additional-info-block__title">EST. TRAVEL TIME</h2>
-                                    <p class="additional-info-block__text">3 YEARS</p>
+                                    <dt class="additional-info-block__title">EST. TRAVEL TIME</dt>
+                                    <dd class="additional-info-block__text">3 YEARS</dd>
                                 </div>
-                            </div>
+                            </dl>
                         </div>
 
                         <div id="mId__titan-tab" data-tab-name="titan" role="tabpanel" class="tab-panel__tab">
@@ -206,22 +208,22 @@
                                 </p>
                             </div>
                             <hr class="tab-panel__separator" />
-                            <div class="tab-panel__additional-info">
+                            <dl class="tab-panel__additional-info">
                                 <div class="additional-info-block">
-                                    <h2 class="additional-info-block__title">AVG. DISTANCE</h2>
-                                    <p class="additional-info-block__text">1.6 BIL. KM</p>
+                                    <dt class="additional-info-block__title">AVG. DISTANCE</dt>
+                                    <dd class="additional-info-block__text">1.6 BIL. KM</dd>
                                 </div>
                                 <div class="additional-info-block">
-                                    <h2 class="additional-info-block__title">EST. TRAVEL TIME</h2>
-                                    <p class="additional-info-block__text">7 YEARS</p>
+                                    <dt class="additional-info-block__title">EST. TRAVEL TIME</dt>
+                                    <dd class="additional-info-block__text">7 YEARS</dd>
                                 </div>
-                            </div>
+                            </dl>
                         </div>
                     </div>
                 </div>
             </section>
         </main>
-        <!-- <script src="./js/reset_focus_on_the_page.js"></script> -->
-        <script src="./js/destination__tab_switcher.js" async></script>
+
+        <script src="./js/destination__tab_switcher.js"></script>
     </body>
 </html>

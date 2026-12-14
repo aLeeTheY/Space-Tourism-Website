@@ -24,25 +24,25 @@
     </head>
     <body class="body body--crew">
         <header class="header">
-            <a href="./index.html" class="logo-btn">
-                <img class="logo-btn__img" src="./assets/images/icons/logo.svg" alt="Logo icon" />
+            <a href="./index.html" class="logo-btn" aria-label="Go to Home page">
+                <img class="logo-btn__img" src="./assets/images/icons/logo.svg" alt="" />
             </a>
-            <nav class="site-navigation" id="site-navigation">
+            <a href="#site-navigation" class="menu-btn" aria-label="Open menu">
+                <img class="menu-btn__img" src="./assets/images/icons/menu.svg" alt="" />
+            </a>
+            <nav class="site-navigation" id="site-navigation" aria-label="Website pages selection">
                 <div class="site-navigation__close-menu-btn">
-                    <a href="#" class="close-menu-btn">
-                        <img class="close-menu-btn__img" src="./assets/images/icons/menu_close.svg" alt="Menu close button" />
+                    <a href="#" class="close-menu-btn" aria-label="Close menu">
+                        <img class="close-menu-btn__img" src="./assets/images/icons/menu_close.svg" alt="" />
                     </a>
                 </div>
                 <ol class="site-navigation__list">
                     <li class="site-navigation__item"><a href="./index.html" class="site-navigation__link">Home</a></li>
                     <li class="site-navigation__item"><a href="./destination.html" class="site-navigation__link">Destination</a></li>
-                    <li class="site-navigation__item"><a href="#!" class="site-navigation__link active">Crew</a></li>
+                    <li class="site-navigation__item"><a href="#!" class="site-navigation__link active" aria-current="page">Crew</a></li>
                     <li class="site-navigation__item"><a href="./technology.html" class="site-navigation__link">Technology</a></li>
                 </ol>
             </nav>
-            <a href="#site-navigation" class="menu-btn">
-                <img class="menu-btn__img" src="./assets/images/icons/menu.svg" alt="Hamburger menu button" />
-            </a>
         </header>
         <main class="wrapper wrapper--crew">
             <section class="crew">
@@ -52,7 +52,7 @@
                 </h1>
                 <div class="crew__content">
                     <div class="tab-panel tab-panel--crew">
-                        <div id="mId__douglas-tab" data-tab-name="douglas" role="tabpanel" tabindex="0" class="tab-panel__tab active">
+                        <div id="mId__douglas-tab" data-tab-name="douglas" role="tabpanel" class="tab-panel__tab active">
                             <div class="tab-panel__header-group">
                                 <span class="tab-panel__surtitle">Commander</span>
                                 <h2 class="tab-panel__title">Douglas Hurley</h2>
@@ -100,7 +100,7 @@
                             </p>
                         </div>
 
-                        <nav class="tab-panel__pagination tab-panel-pagination">
+                        <nav class="tab-panel__pagination tab-panel-pagination" aria-label="Crew selection">
                             <ul class="tab-panel-pagination__list" role="tablist">
                                 <li class="tab-panel-pagination__item" role="presentation">
                                     <button
@@ -110,7 +110,7 @@
                                         data-tab-name="douglas"
                                         aria-selected="true"
                                         aria-controls="mId__douglas-tab"
-                                        aria-label="Set active tab - Douglas"
+                                        aria-label="Select tab - Douglas"
                                         class="tab-panel-pagination__button active"></button>
                                 </li>
                                 <li class="tab-panel-pagination__item" role="presentation">
@@ -121,7 +121,7 @@
                                         data-tab-name="mark"
                                         aria-selected="false"
                                         aria-controls="mId__mark-tab"
-                                        aria-label="Set active tab - Mark"
+                                        aria-label="Select tab - Mark"
                                         class="tab-panel-pagination__button"></button>
                                 </li>
                                 <li class="tab-panel-pagination__item" role="presentation">
@@ -132,7 +132,7 @@
                                         data-tab-name="victor"
                                         aria-selected="false"
                                         aria-controls="mId__victor-tab"
-                                        aria-label="Set active tab - Victor"
+                                        aria-label="Select tab - Victor"
                                         class="tab-panel-pagination__button"></button>
                                 </li>
                                 <li class="tab-panel-pagination__item" role="presentation">
@@ -143,7 +143,7 @@
                                         data-tab-name="anousheh"
                                         aria-selected="false"
                                         aria-controls="mId__anousheh-tab"
-                                        aria-label="Set active tab - Anousheh"
+                                        aria-label="Select tab - Anousheh"
                                         class="tab-panel-pagination__button"></button>
                                 </li>
                             </ul>
@@ -179,7 +179,7 @@
                 </div>
             </section>
         </main>
-        <!-- <script src="./js/reset_focus_on_the_page.js"></script> -->
-        <script src="./js/crew__tab_switcher.js" async></script>
+
+        <script src="./js/crew__tab_switcher.js"></script>
     </body>
 </html>
