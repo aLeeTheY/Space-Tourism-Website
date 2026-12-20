@@ -48,8 +48,8 @@
         <li>
           <a href="#showcase">🎬 Showcase</a>
           <ul>
-            <li><a href="#website-walkthrough">🖥️📱 Website Walkthrough</a></li>
-            <li><a href="#responsive-design-demo">📐 Responsive Design Demo</a></li>
+            <li><a href="#website-walkthrough">🖥️📱 Website Walkthrough (Desktop + Mobile)</a></li>
+            <li><a href="#responsive-design-demo">📐 Responsive Design Demo (DevTools Stretch Test)</a></li>
           </ul>
         </li>
         <li><a href="#key-features">✨ Key Features</a></li>
@@ -121,12 +121,12 @@ A video demonstration of the project is presented below _(click any image to ope
 
 ### ✨ Key Features <span id="key-features"></span>
 
-- 🖥️ **Responsive Design**: the interface renders correctly on desktop, tablet, and mobile devices.
-- 🎯 **Pixel Perfect**: strict adherence of the layout to the original design mockup.
-- ✨ **Interactive Elements**: tab switching and pagination implemented with TypeScript on specific pages.
-- 🧩 **BEM Methodology**: application of the `Block-Element-Modifier` naming convention during layout development.
-- ⚡ **Load Optimization**: usage of `.webp` image format.
-- 🌐 **Cross-browser CSS**: Autoprefixer automatically adds vendor prefixes based on the target browser list from `.browserslistrc`, ensuring consistent style rendering across target browsers.
+- 🖥️ **Responsive Design:** the interface renders correctly on desktop, tablet, and mobile devices.
+- 🎯 **Pixel Perfect:** strict adherence of the layout to the original design mockup.
+- ✨ **Interactive Elements:** tab switching and pagination implemented with TypeScript on specific pages.
+- 🧩 **BEM Methodology:** application of the `Block-Element-Modifier` naming convention during layout development.
+- ⚡ **Load Optimization:** usage of `.webp` image format.
+- 🌐 **Cross-browser CSS:** Autoprefixer automatically adds vendor prefixes based on the target browser list from `.browserslistrc`, ensuring consistent style rendering across target browsers.
 
 #### ⚡ Google Lighthouse Benchmark <a id="google-lighthouse-benchmark"></a>
 
@@ -134,9 +134,9 @@ Below are the **Google Lighthouse** benchmark results for the desktop and mobile
 
 <div align="center">
 
-|                          🖥️ Desktop Version                          |                         📱 Mobile Version                          |
-| :------------------------------------------------------------------: | :----------------------------------------------------------------: |
-| ![Lighthouse Desktop](docs/assets/benchmark/lighthouse__desktop.png) | ![Lighthouse Mobile](docs/assets/benchmark/lighthouse__mobile.png) |
+|                                  🖥️ Desktop Version                                  |                                 📱 Mobile Version                                 |
+| :----------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------: |
+| ![Lighthouse Desktop: 100/100/96/100](docs/assets/benchmark/lighthouse__desktop.png) | ![Lighthouse Mobile: 99/100/96/100](docs/assets/benchmark/lighthouse__mobile.png) |
 
 </div>
 
@@ -153,7 +153,7 @@ _For convenience, all information is divided into categories._
 <summary>🎨 Frontend</summary>
 
 - [![HTML][HTML-logo]][HTML-url] <sup>— markup language for structuring content</sup>
-- [![Sass][Sass-logo]][Sass-url] <sup>— CSS preprocessor for modular styling</sup>
+- [![Sass][Sass-logo]][Sass-url] <sup>— CSS preprocessor for styles</sup>
 - [![TypeScript][TypeScript-logo]][TypeScript-url] <sup>— statically typed language for client-side logic development</sup>
 
 </details>
@@ -161,7 +161,7 @@ _For convenience, all information is divided into categories._
 <details>
 <summary>📦 Build</summary>
 
-- [![Node.js][NodeJS-logo]][NodeJS-url] <sup>— runtime environment for JavaScript packages</sup>
+- [![Node.js][NodeJS-logo]][NodeJS-url] <sup>— runtime environment for JavaScript</sup>
   - [![npm][npm-logo]][npm-url] <sup>— JavaScript package manager and dependency management</sup>
 - [![PostCSS][PostCSS-logo]][PostCSS-url] <sup>— CSS post-processing and optimization</sup>
   - [![Autoprefixer][Autoprefixer-logo]][Autoprefixer-url] <sup>— PostCSS plugin for automatic vendor prefixing based on Browserslist</sup>
@@ -362,11 +362,11 @@ The following `npm` commands are used in the project:
 
 ## 🧠 Development Challenges <span id="development-challenges"></span>
 
-- **Content placement for tabs and pagination**: switching blocks via JavaScript requires all content to be already present in the HTML document. Therefore, all blocks were marked up in advance, and the switching is handled by JavaScript.
-- **Text parameter duplication**: without a single point of control, sizes, line heights, and font weights would have to be declared in every component. Therefore, common properties were extracted into SCSS mixins and reused across component styles.
-- **Maintaining structure with a large volume of files**: as development progresses, a lot of files, classes, and DOM elements accumulate — keeping track of all connections between components and their media queries becomes physically difficult, requiring extreme concentration when making changes, otherwise there is a risk of making a mistake.
-- **Disabling iOS auto-detection**: the `format-detection` meta tag (`telephone=no, date=no, address=no, email=no`) disables the automatic recognition of phone numbers, dates, addresses, and emails, which iOS turned into clickable links with system styling.
-- **Sticky `:hover` on touch screens**: on touch screens, the `:hover` state does not reset after a tap — therefore, hover styles were restricted via a `@media (hover: hover)` media query.
+- **Content placement for tabs and pagination:** switching blocks via JavaScript requires all content to be already present in the HTML document. Therefore, all blocks were marked up in advance, and the switching is handled by JavaScript.
+- **Text parameter duplication:** without a single point of control, sizes, line heights, and font weights would have to be declared in every component. Therefore, common properties were extracted into SCSS mixins and reused across component styles.
+- **Maintaining structure with a large volume of files:** as development progresses, a lot of files, classes, and DOM elements accumulate — keeping track of all connections between components and their media queries becomes physically difficult, requiring extreme concentration when making changes, otherwise there is a risk of making a mistake.
+- **Disabling iOS auto-detection:** the `format-detection` meta tag (`telephone=no, date=no, address=no, email=no`) disables the automatic recognition of phone numbers, dates, addresses, and emails, which iOS turned into clickable links with system styling.
+- **Sticky `:hover` on touch screens:** on touch screens, the `:hover` state does not reset after a tap — therefore, hover styles were restricted via a `@media (hover: hover)` media query.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -375,11 +375,11 @@ The following `npm` commands are used in the project:
 
 ## 📈 Key Skills <span id="key-skills"></span>
 
-- **Responsive Layout**: acquired skills in working with CSS media queries.
-- **7-1 Pattern**: mastered the principle of organizing folder structure for styles to facilitate project maintenance.
-- **BEM Methodology**: studied BEM principles and applied them in practice.
-- **Interactive Components in TypeScript**: implemented tab switching and pagination in TypeScript without using third-party libraries.
-- **Page Load Optimization**: applied `.webp` image format and minification of CSS and JavaScript files (during `production` configuration build).
+- **Responsive Layout:** acquired skills in working with CSS media queries.
+- **7-1 Pattern:** mastered the principle of organizing folder structure for styles to facilitate project maintenance.
+- **BEM Methodology:** studied BEM principles and applied them in practice.
+- **Interactive Components in TypeScript:** implemented tab switching and pagination in TypeScript without using third-party libraries.
+- **Page Load Optimization:** applied `.webp` image format and minification of CSS and JavaScript files (during `production` configuration build).
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
